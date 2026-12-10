@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Fulfilment — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="warehouse-dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Manager: Vikram Deshmukh · WH-01</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Assigned: WH-01 Main Vashi Hub</div>
+<a class="nav-link" href="warehouse-dashboard.html"><span>Warehouse Home</span></a>
+<a class="nav-link" href="warehouse-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="warehouse-inventory.html"><span>Inventory & Damage</span></a>
+<a class="nav-link active" href="warehouse-fulfilment.html"><span>Order Fulfilment</span></a>
+<a class="nav-link" href="warehouse-staff.html"><span>Warehouse Staff</span></a>
+<div class="nav-group-label">Access Control</div>
+<a class="nav-link" href="access-denied.html"><span>WH-02 Bhiwandi (Restricted)</span></a>
+<a class="nav-link" href="access-denied.html"><span>WH-03 Panvel (Restricted)</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="warehouse-dashboard.html">WH-01 Main Vashi Hub</a>
+          <span class="crumb-sep">/</span>
+          <strong>Order Fulfilment</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace">
+            <a href="dashboard.html">Wholesaler</a>
+            <a href="partner-dashboard.html">Delivery Partner</a>
+            <a href="accountant-dashboard.html">Accountant</a>
+            <a class="active" href="warehouse-dashboard.html">Warehouse</a>
+          </div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="banner banner-muted">
+          <span><strong>Assigned Scope:</strong> You are signed in to <strong>WH-01 Main Vashi Hub</strong>. Access to other warehouses and financial records is restricted.</span>
+          <a class="btn btn-sm btn-ghost" href="access-denied.html">Test Restricted Access</a>
+        </div>
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Order Fulfilment</h1>
+            <p class="page-subtitle">Pick, pack, and dispatch products allocated specifically to WH-01 Main Vashi Hub.</p>
+          </div>
+          <div class="action-bar">
+            
+          </div>
+        </div>
+        
+<div class="banner">
+  <span><strong>Order Distribution Scope:</strong> Showing only the products and quantities allocated to <strong>WH-01 Main Vashi Hub</strong> under parent order <strong>ORD-2091</strong>. WH-02's allocation is hidden from this view.</span>
+</div>
+
+<div class="card card-strong">
+  <div class="card-header">
+    <h2 class="card-title">FUL-2091-WH01 (Parent Order: ORD-2091 · Metro Mart)</h2>
+    <span class="badge badge-solid">Status: Packed</span>
+  </div>
+  <div class="card-body">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Product Allocated to WH-01</th><th>Rack / Shelf / Bin</th><th class="text-right">WH-01 Allocated Qty</th><th class="text-right">Picked Qty</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Basmati Rice 25kg</td><td class="mono">Rack A / S2 / B04</td><td class="num text-right"><strong>100</strong></td><td class="text-right"><input type="number" value="100" style="max-width:80px;text-align:right;" /></td><td><span class="badge badge-solid">Packed</span></td></tr>
+          <tr><td>Refined Sunflower Oil 15L</td><td class="mono">Rack C / S1 / B02</td><td class="num text-right"><strong>14</strong></td><td class="text-right"><input type="number" value="14" style="max-width:80px;text-align:right;" /></td><td><span class="badge badge-solid">Packed</span></td></tr>
+          <tr><td>Turmeric Powder 10kg</td><td class="mono">Rack B / S1 / B01</td><td class="num text-right"><strong>30</strong></td><td class="text-right"><input type="number" value="30" style="max-width:80px;text-align:right;" /></td><td><span class="badge badge-solid">Packed</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="action-bar">
+      <a class="btn btn-secondary" href="warehouse-fulfilment.html">Mark Processing</a>
+      <a class="btn btn-secondary" href="warehouse-fulfilment.html">Mark Packed</a>
+      <a class="btn btn-primary" href="warehouse-fulfilment.html">Dispatch &amp; Deduct WH-01 Stock →</a>
+      <a class="btn btn-ghost" href="warehouse-fulfilment.html">Mark Delivered</a>
+    </div>
+  </div>
+</div>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>

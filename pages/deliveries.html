@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deliveries — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Wholesaler Workspace</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+<a class="nav-link" href="dashboard.html"><span>Dashboard</span></a>
+<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
+<div class="nav-group-label">Users</div>
+<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
+<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
+<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
+<div class="nav-group-label">Directory</div>
+<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
+<a class="nav-link" href="products.html"><span>Products</span></a>
+<a class="nav-link" href="stores.html"><span>Stores</span></a>
+<a class="nav-link" href="vendors.html"><span>Vendors</span></a>
+<div class="nav-group-label">Supply & Stock</div>
+<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
+<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
+<div class="nav-group-label">Orders & Dispatch</div>
+<a class="nav-link" href="orders.html"><span>Store Orders</span></a>
+<a class="nav-link active" href="deliveries.html"><span>Deliveries</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="dashboard.html">Wholesaler</a>
+          <span class="crumb-sep">/</span>
+          <span>Orders & Dispatch</span>
+          <span class="crumb-sep">/</span>
+          <strong>Deliveries</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace"><a class="active" href="dashboard.html">Wholesaler</a><a class="" href="partner-dashboard.html">Delivery Partner</a><a class="" href="accountant-dashboard.html">Accountant</a><a class="" href="warehouse-dashboard.html">Warehouse</a></div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Deliveries</h1>
+            <p class="page-subtitle">Assign delivery partners to packed orders and monitor delivery completion.</p>
+          </div>
+          <div class="action-bar">
+            
+          </div>
+        </div>
+        
+    <details class="inline-panel">
+      <summary class="btn btn-primary">Assign / Change Delivery Partner</summary>
+      <div class="panel-body">
+        <div class="form-grid-3">
+          <div class="field"><label>Order</label><select><option>ORD-2090 · City Grocers</option><option>ORD-2091 · Metro Mart</option></select></div>
+          <div class="field"><label>Delivery Partner</label><select><option>Suresh Patil</option><option>Imran Shaikh</option></select></div>
+          <div class="field"><label>Instructions</label><input type="text" value="Verify OTP at store receiving desk" /></div>
+        </div>
+        <div style="margin-top:12px;text-align:right;"><a class="btn btn-primary" href="deliveries.html">Confirm Assignment</a></div>
+      </div>
+    </details>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Delivery #</th><th>Order #</th><th>Store</th><th>Partner</th><th>Date</th><th>OTP Status</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td class="mono"><a href="delivery-details.html">DEL-885</a></td><td class="mono">ORD-2090</td><td>City Grocers</td><td>Suresh Patil</td><td class="mono">2026-12-10</td><td><span class="badge badge-dashed">Pending</span></td><td><span class="badge badge-outline">In Transit</span></td><td><a class="btn btn-sm btn-primary" href="delivery-details.html">Track &amp; Details</a></td></tr>
+          <tr><td class="mono"><a href="delivery-details.html">DEL-884</a></td><td class="mono">ORD-2089</td><td>Fresh Basket</td><td>Suresh Patil</td><td class="mono">2026-12-09</td><td><span class="badge badge-solid">Verified</span></td><td><span class="badge badge-solid">Delivered</span></td><td><a class="btn btn-sm btn-secondary" href="delivery-details.html">View Proof</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    
+      </main>
+    </div>
+  </div>
+</body>
+</html>

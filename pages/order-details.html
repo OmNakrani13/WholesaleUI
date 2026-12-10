@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Allocation & Tracking — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Wholesaler Workspace · All Warehouses</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+<a class="nav-link" href="dashboard.html"><span>Dashboard</span></a>
+<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
+<div class="nav-group-label">Users</div>
+<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
+<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
+<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
+<div class="nav-group-label">Directory</div>
+<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
+<a class="nav-link" href="products.html"><span>Products</span></a>
+<a class="nav-link" href="stores.html"><span>Stores</span></a>
+<a class="nav-link" href="vendors.html"><span>Vendors</span></a>
+<div class="nav-group-label">Supply & Stock</div>
+<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
+<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
+<div class="nav-group-label">Orders & Dispatch</div>
+<a class="nav-link active" href="orders.html"><span>Store Orders</span></a>
+<a class="nav-link" href="deliveries.html"><span>Deliveries</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="dashboard.html">Wholesaler</a>
+          <span class="crumb-sep">/</span>
+          <span>Store Orders</span>
+          <span class="crumb-sep">/</span>
+          <strong>Order Allocation & Tracking</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace">
+            <a class="active" href="dashboard.html">Wholesaler</a>
+            <a href="partner-dashboard.html">Delivery Partner</a>
+            <a href="accountant-dashboard.html">Accountant</a>
+            <a href="warehouse-dashboard.html">Warehouse</a>
+          </div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Order Allocation & Tracking</h1>
+            <p class="page-subtitle">Automated minimum-warehouse allocation, warehouse-wise fulfilment records, stock reservation, and shortage checks.</p>
+          </div>
+          <div class="action-bar">
+            <a class="btn btn-secondary" href="orders.html">← Back to Orders</a>
+          </div>
+        </div>
+        
+<div class="summary-strip">
+  <div><strong>Order ORD-2091</strong> · Metro Mart Supermarket</div>
+  <div>Smart Allocation: <strong>2 of 3 Warehouses Selected (Minimum Set)</strong></div>
+  <div>Stock Lock: <span class="badge badge-solid">Reserved (Idempotent)</span></div>
+</div>
+
+<div class="card card-strong">
+  <div class="card-header">
+    <h2 class="card-title">Smart Order Allocation · Minimum Warehouse Plan</h2>
+    <span class="badge badge-outline">WH-03 Panvel skipped (Not Needed)</span>
+  </div>
+  <div class="card-body">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th class="text-right">Ordered Qty</th>
+            <th class="text-right">WH-01 Avail</th>
+            <th class="text-right">WH-02 Avail</th>
+            <th class="text-right">WH-03 Avail</th>
+            <th class="text-right">Allocated WH-01</th>
+            <th class="text-right">Allocated WH-02</th>
+            <th>Reservation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Basmati Rice 25kg</strong></td>
+            <td class="num text-right">140</td>
+            <td class="num text-right">120</td>
+            <td class="num text-right">60</td>
+            <td class="num text-right">0</td>
+            <td class="num text-right"><strong>100</strong></td>
+            <td class="num text-right"><strong>40</strong></td>
+            <td><span class="badge badge-solid">Reserved (140)</span></td>
+          </tr>
+          <tr>
+            <td><strong>Sunflower Oil 15L</strong></td>
+            <td class="num text-right">20</td>
+            <td class="num text-right">14</td>
+            <td class="num text-right">6</td>
+            <td class="num text-right">0</td>
+            <td class="num text-right"><strong>14</strong></td>
+            <td class="num text-right"><strong>6</strong></td>
+            <td><span class="badge badge-solid">Reserved (20)</span></td>
+          </tr>
+          <tr>
+            <td><strong>Turmeric Powder 10kg</strong></td>
+            <td class="num text-right">30</td>
+            <td class="num text-right">60</td>
+            <td class="num text-right">15</td>
+            <td class="num text-right">0</td>
+            <td class="num text-right"><strong>30</strong></td>
+            <td class="num text-right">0</td>
+            <td><span class="badge badge-solid">Reserved (30)</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="action-bar">
+      <a class="btn btn-primary" href="order-details.html">Confirm Allocation &amp; Lock Stock</a>
+      <a class="btn btn-secondary" href="deliveries.html">Assign Delivery →</a>
+      <a class="btn btn-ghost" href="orders.html">Cancel Order &amp; Release Reserved Stock</a>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2 class="card-title">Warehouse-Wise Fulfilment Distribution &amp; Tracking</h2>
+    <span class="badge badge-outline">Tracked under ORD-2091</span>
+  </div>
+  <div class="table-wrap" style="border:none;margin-bottom:0;">
+    <table>
+      <thead><tr><th>Fulfilment ID</th><th>Warehouse &amp; Manager</th><th>Assigned Items &amp; Quantities</th><th>Pipeline Status</th><th>Last Update</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="mono"><strong>FUL-2091-WH01</strong></td>
+          <td><strong>WH-01 Main Vashi Hub</strong><br><span style="font-size:12px;color:var(--ink-muted);">Vikram Deshmukh</span></td>
+          <td>Basmati Rice 25kg (100), Sunflower Oil 15L (14), Turmeric 10kg (30)</td>
+          <td>Pending → Processing → <span class="badge badge-solid">Packed</span> → Dispatched → Delivered</td>
+          <td class="mono">2026-12-11 10:15</td>
+        </tr>
+        <tr>
+          <td class="mono"><strong>FUL-2091-WH02</strong></td>
+          <td><strong>WH-02 Bhiwandi Annex</strong><br><span style="font-size:12px;color:var(--ink-muted);">Sanjay Kulkarni</span></td>
+          <td>Basmati Rice 25kg (40), Sunflower Oil 15L (6)</td>
+          <td>Pending → <span class="badge badge-outline">Processing</span> → Packed → Dispatched → Delivered</td>
+          <td class="mono">2026-12-11 09:50</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<details class="inline-panel" open>
+  <summary class="btn btn-dashed">Insufficient Combined Stock View (Example: ORD-2092)</summary>
+  <div class="panel-body">
+    <div class="panel-head">
+      <h3>Combined Inventory Shortage Breakdown · ORD-2092</h3>
+      <span class="badge badge-dashed">Cannot Fulfill Complete Order</span>
+    </div>
+    <div class="table-wrap" style="margin-bottom:10px;">
+      <table>
+        <thead>
+          <tr><th>Product</th><th class="text-right">Requested</th><th class="text-right">WH-01</th><th class="text-right">WH-02</th><th class="text-right">WH-03</th><th class="text-right">Combined Avail</th><th class="text-right">Shortage</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Basmati Rice 25kg</td><td class="num text-right">50</td><td class="num text-right">120</td><td class="num text-right">60</td><td class="num text-right">0</td><td class="num text-right">180</td><td class="num text-right">0 (OK)</td></tr>
+          <tr><td><strong>Refined Sunflower Oil 15L</strong></td><td class="num text-right">35</td><td class="num text-right">14</td><td class="num text-right">6</td><td class="num text-right">0</td><td class="num text-right">20</td><td class="num text-right"><strong>15 Tins Short</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="action-bar">
+      <a class="btn btn-sm btn-primary" href="purchases.html">Create Purchase Order for 15 Tins →</a>
+      <a class="btn btn-sm btn-secondary" href="orders.html">Cancel / Hold Order</a>
+    </div>
+  </div>
+</details>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>

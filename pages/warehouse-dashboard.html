@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warehouse Home — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="warehouse-dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Manager: Vikram Deshmukh · WH-01</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Assigned: WH-01 Main Vashi Hub</div>
+<a class="nav-link active" href="warehouse-dashboard.html"><span>Warehouse Home</span></a>
+<a class="nav-link" href="warehouse-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="warehouse-inventory.html"><span>Inventory & Damage</span></a>
+<a class="nav-link" href="warehouse-fulfilment.html"><span>Order Fulfilment</span></a>
+<a class="nav-link" href="warehouse-staff.html"><span>Warehouse Staff</span></a>
+<div class="nav-group-label">Access Control</div>
+<a class="nav-link" href="access-denied.html"><span>WH-02 Bhiwandi (Restricted)</span></a>
+<a class="nav-link" href="access-denied.html"><span>WH-03 Panvel (Restricted)</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="warehouse-dashboard.html">WH-01 Main Vashi Hub</a>
+          <span class="crumb-sep">/</span>
+          <strong>Warehouse Home</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace">
+            <a href="dashboard.html">Wholesaler</a>
+            <a href="partner-dashboard.html">Delivery Partner</a>
+            <a href="accountant-dashboard.html">Accountant</a>
+            <a class="active" href="warehouse-dashboard.html">Warehouse</a>
+          </div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="banner banner-muted">
+          <span><strong>Assigned Scope:</strong> You are signed in to <strong>WH-01 Main Vashi Hub</strong>. Access to other warehouses and financial records is restricted.</span>
+          <a class="btn btn-sm btn-ghost" href="access-denied.html">Test Restricted Access</a>
+        </div>
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Warehouse Home</h1>
+            <p class="page-subtitle">Dashboard scoped exclusively to WH-01 Main Vashi Hub (inventory, staff, receiving, and assigned order fulfilments).</p>
+          </div>
+          <div class="action-bar">
+            
+          </div>
+        </div>
+        
+<div class="kpi-grid">
+  <div class="kpi-card"><div class="kpi-label">WH-01 Available Units</div><div class="kpi-value">4,280</div></div>
+  <div class="kpi-card"><div class="kpi-label">WH-01 Reserved Units</div><div class="kpi-value">390</div></div>
+  <div class="kpi-card"><div class="kpi-label">WH-01 Damaged Units</div><div class="kpi-value">19</div></div>
+  <div class="kpi-card"><div class="kpi-label">WH-01 Pending Receipts</div><div class="kpi-value">2 POs</div></div>
+  <div class="kpi-card"><div class="kpi-label">WH-01 Fulfilments</div><div class="kpi-value">6</div><div class="kpi-meta">Only items allocated to WH-01</div></div>
+  <div class="kpi-card"><div class="kpi-label">WH-01 Staff</div><div class="kpi-value">8</div><div class="kpi-meta">Pickers &amp; packers</div></div>
+</div>
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-header"><h2 class="card-title">Assigned Fulfilment Queue (WH-01 Only)</h2><a class="btn btn-sm btn-primary" href="warehouse-fulfilment.html">Process Orders →</a></div>
+    <div class="table-wrap" style="border:none;margin-bottom:0;">
+      <table>
+        <thead><tr><th>Fulfilment #</th><th>Parent Order</th><th>WH-01 Allocated Items</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono"><a href="warehouse-fulfilment.html">FUL-2091-WH01</a></td><td class="mono">ORD-2091</td><td>Rice (100), Oil (14), Turmeric (30)</td><td><span class="badge badge-solid">Packed</span></td></tr>
+          <tr><td class="mono"><a href="warehouse-fulfilment.html">FUL-2090-WH01</a></td><td class="mono">ORD-2090</td><td>Sunflower Oil (15)</td><td><span class="badge badge-outline">Dispatched</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><h2 class="card-title">Incoming Purchase Orders (WH-01)</h2><a class="btn btn-sm btn-secondary" href="warehouse-receiving.html">Receive →</a></div>
+    <div class="table-wrap" style="border:none;margin-bottom:0;">
+      <table>
+        <thead><tr><th>PO #</th><th>Vendor</th><th>Expected</th><th>Items</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">PO-704</td><td>Kisan Agro Mills</td><td class="mono">2026-12-14</td><td>Basmati Rice 25kg (50)</td><td><span class="badge badge-outline">Awaiting</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>

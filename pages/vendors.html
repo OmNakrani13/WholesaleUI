@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vendors — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Wholesaler Workspace</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+<a class="nav-link" href="dashboard.html"><span>Dashboard</span></a>
+<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
+<div class="nav-group-label">Users</div>
+<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
+<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
+<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
+<div class="nav-group-label">Directory</div>
+<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
+<a class="nav-link" href="products.html"><span>Products</span></a>
+<a class="nav-link" href="stores.html"><span>Stores</span></a>
+<a class="nav-link active" href="vendors.html"><span>Vendors</span></a>
+<div class="nav-group-label">Supply & Stock</div>
+<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
+<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
+<div class="nav-group-label">Orders & Dispatch</div>
+<a class="nav-link" href="orders.html"><span>Store Orders</span></a>
+<a class="nav-link" href="deliveries.html"><span>Deliveries</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="dashboard.html">Wholesaler</a>
+          <span class="crumb-sep">/</span>
+          <span>Directory</span>
+          <span class="crumb-sep">/</span>
+          <strong>Vendors</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace"><a class="active" href="dashboard.html">Wholesaler</a><a class="" href="partner-dashboard.html">Delivery Partner</a><a class="" href="accountant-dashboard.html">Accountant</a><a class="" href="warehouse-dashboard.html">Warehouse</a></div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Vendors</h1>
+            <p class="page-subtitle">Suppliers, GST details, contacts, and payable balances.</p>
+          </div>
+          <div class="action-bar">
+            
+          </div>
+        </div>
+        
+    <details class="inline-panel">
+      <summary class="btn btn-primary">+ Add Vendor</summary>
+      <div class="panel-body">
+        <div class="panel-head"><h3>Vendor Details</h3></div>
+        <div class="form-grid-3">
+          <div class="field"><label>Vendor Name</label><input type="text" value="Kisan Agro Mills Pvt. Ltd." /></div>
+          <div class="field"><label>GST Number</label><input type="text" value="27AAACK4412D1Z8" /></div>
+          <div class="field"><label>Contact Person</label><input type="text" value="Mahesh Patel" /></div>
+          <div class="field"><label>Mobile</label><input type="tel" value="+91 98250 11990" /></div>
+          <div class="field"><label>Email</label><input type="email" value="dispatch@kisanagro.in" /></div>
+          <div class="field"><label>Address</label><input type="text" value="GIDC Estate, Unjha, Gujarat" /></div>
+        </div>
+        <div style="margin-top:12px;text-align:right;"><a class="btn btn-primary" href="vendors.html">Save Vendor</a></div>
+      </div>
+    </details>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Vendor</th><th>GST Number</th><th>Contact</th><th>Address</th><th class="text-right">Outstanding</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Kisan Agro Mills Pvt. Ltd.</strong></td>
+            <td class="mono">27AAACK4412D1Z8</td>
+            <td>Mahesh Patel · +91 98250 11990</td>
+            <td>GIDC Estate, Unjha</td>
+            <td class="num text-right"><strong>₹1,85,000</strong></td>
+            <td><div class="table-actions"><a class="btn btn-sm btn-primary" href="vendor-details.html">Details &amp; Products</a><a class="btn btn-sm btn-ghost" href="vendors.html">Delete</a></div></td>
+          </tr>
+          <tr>
+            <td><strong>Golden Refinery Corp</strong></td>
+            <td class="mono">24AABCG8821P1Z3</td>
+            <td>Ramesh Joshi · +91 98980 33221</td>
+            <td>Kandla Port Rd, Gandhidham</td>
+            <td class="num text-right">₹92,400</td>
+            <td><div class="table-actions"><a class="btn btn-sm btn-primary" href="vendor-details.html">Details &amp; Products</a><a class="btn btn-sm btn-ghost" href="vendors.html">Delete</a></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    
+      </main>
+    </div>
+  </div>
+</body>
+</html>

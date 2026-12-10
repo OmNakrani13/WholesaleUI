@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store Orders — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Wholesaler Workspace · All Warehouses</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+<a class="nav-link" href="dashboard.html"><span>Dashboard</span></a>
+<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
+<div class="nav-group-label">Users</div>
+<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
+<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
+<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
+<div class="nav-group-label">Directory</div>
+<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
+<a class="nav-link" href="products.html"><span>Products</span></a>
+<a class="nav-link" href="stores.html"><span>Stores</span></a>
+<a class="nav-link" href="vendors.html"><span>Vendors</span></a>
+<div class="nav-group-label">Supply & Stock</div>
+<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
+<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
+<div class="nav-group-label">Orders & Dispatch</div>
+<a class="nav-link active" href="orders.html"><span>Store Orders</span></a>
+<a class="nav-link" href="deliveries.html"><span>Deliveries</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="dashboard.html">Wholesaler</a>
+          <span class="crumb-sep">/</span>
+          <span>Orders & Dispatch</span>
+          <span class="crumb-sep">/</span>
+          <strong>Store Orders</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace">
+            <a class="active" href="dashboard.html">Wholesaler</a>
+            <a href="partner-dashboard.html">Delivery Partner</a>
+            <a href="accountant-dashboard.html">Accountant</a>
+            <a href="warehouse-dashboard.html">Warehouse</a>
+          </div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Store Orders</h1>
+            <p class="page-subtitle">Process customer orders with automatic minimum-warehouse allocation and track warehouse-wise fulfilment.</p>
+          </div>
+          <div class="action-bar">
+            
+          </div>
+        </div>
+        
+<details class="inline-panel">
+  <summary class="btn btn-primary">+ Create Store Order (Auto-Allocate Across Warehouses)</summary>
+  <div class="panel-body">
+    <div class="panel-head"><h3>New Store Order</h3></div>
+    <div class="form-grid-3">
+      <div class="field"><label>Store</label><select><option>Metro Mart Supermarket</option><option>City Grocers</option><option>Fresh Basket</option></select></div>
+      <div class="field"><label>Order Date</label><input type="date" value="2026-12-11" /></div>
+      <div class="field"><label>Product</label><select><option>Basmati Rice 25kg (Combined Avail: 180)</option><option>Sunflower Oil 15L (Combined Avail: 20)</option></select></div>
+      <div class="field"><label>Requested Qty</label><input type="number" value="140" /></div>
+      <div class="field span-2"><label>Allocation Mode</label><input type="text" value="Automatic — Select Minimum Warehouses Required" readonly /></div>
+    </div>
+    <div style="margin-top:12px;text-align:right;"><a class="btn btn-primary" href="order-details.html">Run Smart Allocation →</a></div>
+  </div>
+</details>
+
+<div class="toolbar">
+  <div class="toolbar-group">
+    <input class="input-inline" type="text" placeholder="Search order # or store..." />
+    <select style="max-width:190px;"><option>All Status</option><option>Pending</option><option>Processing</option><option>Packed</option><option>Dispatched</option><option>Delivered</option><option>Insufficient Stock</option></select>
+    <a class="btn btn-secondary btn-sm" href="orders.html">Filter</a>
+  </div>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Order #</th><th>Store</th><th>Date</th><th>Warehouses Selected</th><th>Warehouse Fulfilment Progress</th><th class="text-right">Amount</th><th>Overall Status</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="mono"><a href="order-details.html">ORD-2091</a></td>
+        <td><strong>Metro Mart</strong></td>
+        <td class="mono">2026-12-11</td>
+        <td class="mono">WH-01 + WH-02 (Min 2)</td>
+        <td>WH-01: Packed · WH-02: Processing</td>
+        <td class="num text-right">₹3,92,400</td>
+        <td><span class="badge badge-outline">Processing</span></td>
+        <td><a class="btn btn-sm btn-primary" href="order-details.html">Allocation &amp; Track →</a></td>
+      </tr>
+      <tr>
+        <td class="mono"><a href="order-details.html">ORD-2092</a></td>
+        <td><strong>Fresh Basket</strong></td>
+        <td class="mono">2026-12-11</td>
+        <td class="mono">None (Shortage)</td>
+        <td>Sunflower Oil short by 15 tins</td>
+        <td class="num text-right">₹74,200</td>
+        <td><span class="badge badge-dashed">Insufficient Stock</span></td>
+        <td><a class="btn btn-sm btn-secondary" href="order-details.html">View Shortage →</a></td>
+      </tr>
+      <tr>
+        <td class="mono"><a href="order-details.html">ORD-2090</a></td>
+        <td><strong>City Grocers</strong></td>
+        <td class="mono">2026-12-09</td>
+        <td class="mono">WH-01 (Min 1)</td>
+        <td>WH-01: Delivered (OTP Verified)</td>
+        <td class="num text-right">₹31,800</td>
+        <td><span class="badge badge-solid">Delivered</span></td>
+        <td><a class="btn btn-sm btn-ghost" href="order-details.html">Details</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>

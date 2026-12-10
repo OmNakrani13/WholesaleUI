@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Wholesaler Workspace · All Warehouses</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+<a class="nav-link active" href="dashboard.html"><span>Dashboard</span></a>
+<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
+<div class="nav-group-label">Users</div>
+<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
+<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
+<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
+<div class="nav-group-label">Directory</div>
+<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
+<a class="nav-link" href="products.html"><span>Products</span></a>
+<a class="nav-link" href="stores.html"><span>Stores</span></a>
+<a class="nav-link" href="vendors.html"><span>Vendors</span></a>
+<div class="nav-group-label">Supply & Stock</div>
+<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
+<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
+<div class="nav-group-label">Orders & Dispatch</div>
+<a class="nav-link" href="orders.html"><span>Store Orders</span></a>
+<a class="nav-link" href="deliveries.html"><span>Deliveries</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="dashboard.html">Wholesaler</a>
+          <span class="crumb-sep">/</span>
+          <span>Overview</span>
+          <span class="crumb-sep">/</span>
+          <strong>Dashboard</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace">
+            <a class="active" href="dashboard.html">Wholesaler</a>
+            <a href="partner-dashboard.html">Delivery Partner</a>
+            <a href="accountant-dashboard.html">Accountant</a>
+            <a href="warehouse-dashboard.html">Warehouse</a>
+          </div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Dashboard</h1>
+            <p class="page-subtitle">Combined overview across all warehouses, smart order allocations, inventory, payments, and deliveries.</p>
+          </div>
+          <div class="action-bar">
+            <a class="btn btn-secondary" href="warehouses.html">Warehouses (3)</a><a class="btn btn-primary" href="orders.html">+ New Store Order</a>
+          </div>
+        </div>
+        
+<div class="kpi-grid">
+  <div class="kpi-card"><div class="kpi-label">Combined Monthly Sales</div><div class="kpi-value">₹18,45,200</div><div class="kpi-meta">142 orders across 3 warehouses</div></div>
+  <div class="kpi-card"><div class="kpi-label">Active Warehouses</div><div class="kpi-value">3</div><div class="kpi-meta">7,640 available units total</div></div>
+  <div class="kpi-card"><div class="kpi-label">Open Store Orders</div><div class="kpi-value">28</div><div class="kpi-meta">Distributed across warehouses</div></div>
+  <div class="kpi-card"><div class="kpi-label">Pending Payments</div><div class="kpi-value">₹4,82,500</div><div class="kpi-meta">From 19 stores</div></div>
+  <div class="kpi-card"><div class="kpi-label">Deliveries Today</div><div class="kpi-value">16</div><div class="kpi-meta">11 delivered · 4 in transit</div></div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2 class="card-title">Multi-Warehouse Summary (Combined View)</h2>
+    <a class="btn btn-sm btn-primary" href="warehouses.html">Manage Warehouses →</a>
+  </div>
+  <div class="table-wrap" style="border:none;margin-bottom:0;">
+    <table>
+      <thead><tr><th>Warehouse</th><th>Manager</th><th class="text-right">Available</th><th class="text-right">Reserved</th><th class="text-right">Open Fulfilments</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td><strong>WH-01 · Main Vashi Hub</strong></td><td>Vikram Deshmukh</td><td class="num text-right">4,280</td><td class="num text-right">390</td><td class="num text-right">6</td><td><a class="btn btn-sm btn-secondary" href="warehouse-details.html">Inspect</a></td></tr>
+        <tr><td><strong>WH-02 · Bhiwandi Annex</strong></td><td>Sanjay Kulkarni</td><td class="num text-right">2,410</td><td class="num text-right">130</td><td class="num text-right">4</td><td><a class="btn btn-sm btn-secondary" href="warehouse-details.html">Inspect</a></td></tr>
+        <tr><td><strong>WH-03 · Panvel Cold Storage</strong></td><td>Meera Nair</td><td class="num text-right">950</td><td class="num text-right">0</td><td class="num text-right">1</td><td><a class="btn btn-sm btn-secondary" href="warehouse-details.html">Inspect</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-header"><h2 class="card-title">Recent Store Orders &amp; Allocation</h2><a class="btn btn-sm btn-ghost" href="orders.html">All Orders →</a></div>
+    <div class="table-wrap" style="border:none;margin-bottom:0;">
+      <table>
+        <thead><tr><th>Order #</th><th>Store</th><th>Warehouses Allocated</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono"><a href="order-details.html">ORD-2091</a></td><td>Metro Mart</td><td class="mono">WH-01 + WH-02 (2)</td><td><span class="badge badge-outline">Processing</span></td></tr>
+          <tr><td class="mono"><a href="order-details.html">ORD-2090</a></td><td>City Grocers</td><td class="mono">WH-01 (1)</td><td><span class="badge badge-solid">Dispatched</span></td></tr>
+          <tr><td class="mono"><a href="order-details.html">ORD-2092</a></td><td>Fresh Basket</td><td class="mono">Insufficient Stock</td><td><span class="badge badge-dashed">Shortage</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><h2 class="card-title">Alerts &amp; Recent Activity</h2><a class="btn btn-sm btn-ghost" href="notifications.html">View All →</a></div>
+    <div class="card-body">
+      <div class="timeline">
+        <div class="timeline-item"><div><strong>Smart Allocation · ORD-2091</strong><div style="font-size:12px;color:var(--ink-muted);">Minimum 2 warehouses selected (WH-01 + WH-02); stock reserved</div></div><a class="btn btn-sm btn-primary" href="order-details.html">Track</a></div>
+        <div class="timeline-item"><div><strong>Low Stock: Refined Sunflower Oil 15L</strong><div style="font-size:12px;color:var(--ink-muted);">Combined available across 3 warehouses: 20 tins</div></div><a class="btn btn-sm btn-secondary" href="inventory.html">Inventory</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+/* ==========================================================================
+   WHOLESALE DESK — Master Entry Stylesheet (Pure Black & White Monochrome)
+   ========================================================================== */
+
+@import url("css/base.css");
+@import url("css/layout.css");
+@import url("css/components.css");
+@import url("css/forms-tables.css");
+@import url("css/auth-reports.css");

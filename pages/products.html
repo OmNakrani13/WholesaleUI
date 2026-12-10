@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Wholesaler Workspace</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+<a class="nav-link" href="dashboard.html"><span>Dashboard</span></a>
+<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
+<div class="nav-group-label">Users</div>
+<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
+<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
+<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
+<div class="nav-group-label">Directory</div>
+<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
+<a class="nav-link active" href="products.html"><span>Products</span></a>
+<a class="nav-link" href="stores.html"><span>Stores</span></a>
+<a class="nav-link" href="vendors.html"><span>Vendors</span></a>
+<div class="nav-group-label">Supply & Stock</div>
+<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
+<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
+<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
+<div class="nav-group-label">Orders & Dispatch</div>
+<a class="nav-link" href="orders.html"><span>Store Orders</span></a>
+<a class="nav-link" href="deliveries.html"><span>Deliveries</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="dashboard.html">Wholesaler</a>
+          <span class="crumb-sep">/</span>
+          <span>Directory</span>
+          <span class="crumb-sep">/</span>
+          <strong>Products</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace"><a class="active" href="dashboard.html">Wholesaler</a><a class="" href="partner-dashboard.html">Delivery Partner</a><a class="" href="accountant-dashboard.html">Accountant</a><a class="" href="warehouse-dashboard.html">Warehouse</a></div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Products</h1>
+            <p class="page-subtitle">View product fields, create new products, edit all attributes, or delete items from your catalog.</p>
+          </div>
+          <div class="action-bar">
+            <a class="btn btn-secondary" href="inventory.html">Open Inventory</a>
+            <a class="btn btn-primary" href="products.html">+ New Product</a>
+          </div>
+        </div>
+
+    <div class="card card-strong">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">Product Record &amp; Editor · PRD-001 (Basmati Rice Premium 25kg)</h2>
+        </div>
+        <div class="action-bar">
+          <span class="badge badge-solid">Active</span>
+          <span class="badge badge-outline">Stock: 180 Avail / 35 Res / 4 Dmg</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="form-grid-3">
+          <div class="field"><label>Product ID</label><input type="text" value="PRD-001" readonly /></div>
+          <div class="field span-2"><label>Product Name</label><input type="text" value="Basmati Rice Premium 25kg" /></div>
+          <div class="field"><label>SKU</label><input type="text" value="GRN-BAS-25K" /></div>
+          <div class="field">
+            <label>Category</label>
+            <select>
+              <option selected>Grains &amp; Pulses</option>
+              <option>Edible Oils</option>
+              <option>Spices</option>
+              <option>Beverages</option>
+              <option>Dairy &amp; Staples</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Unit</label>
+            <select>
+              <option selected>Bag (25 kg)</option>
+              <option>Tin (15 L)</option>
+              <option>Box (24 pcs)</option>
+              <option>Kg</option>
+              <option>Litre</option>
+            </select>
+          </div>
+          <div class="field"><label>GST Tax Rate (%)</label><input type="number" value="5" /></div>
+          <div class="field"><label>Selling Price (₹)</label><input type="number" value="2450" /></div>
+          <div class="field"><label>Minimum Stock Level</label><input type="number" value="50" /></div>
+          <div class="field">
+            <label>Product Status</label>
+            <select>
+              <option selected>Active</option>
+              <option>Inactive</option>
+            </select>
+          </div>
+          <div class="field span-2"><label>Available Stock</label><input type="text" value="180 Bags (OK)" readonly /></div>
+          <div class="field span-3"><label>Description</label><textarea>Long-grain aged basmati rice packed in 25kg moisture-resistant PP bags for wholesale grocery and catering stores.</textarea></div>
+        </div>
+      </div>
+      <div class="card-footer">
+        <a class="btn btn-ghost" href="products.html" style="margin-right:auto;">Delete Product</a>
+        <a class="btn btn-secondary" href="product-details.html">Stock &amp; History →</a>
+        <a class="btn btn-secondary" href="products.html">Save as New Product</a>
+        <a class="btn btn-primary" href="products.html">Update Product</a>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <input class="input-inline" type="text" placeholder="Search ID, product name, SKU..." />
+        <select style="max-width:170px;"><option>All Categories</option><option>Grains &amp; Pulses</option><option>Edible Oils</option><option>Spices</option></select>
+        <select style="max-width:160px;"><option>All Stock Levels</option><option>In Stock</option><option>Low Stock</option></select>
+        <a class="btn btn-secondary btn-sm" href="products.html">Filter</a>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ID / SKU</th>
+            <th>Product Name</th>
+            <th>Category &amp; Unit</th>
+            <th class="text-right">GST</th>
+            <th class="text-right">Selling Price</th>
+            <th class="text-right">Min Stock</th>
+            <th>Stock (Avail / Res / Dmg)</th>
+            <th>CRUD Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mono"><a href="product-details.html">PRD-001</a><br><span style="font-size:11px;color:var(--ink-muted);">GRN-BAS-25K</span></td>
+            <td><strong>Basmati Rice Premium 25kg</strong></td>
+            <td>Grains &amp; Pulses<br><span style="font-size:12px;color:var(--ink-muted);">Bag (25 kg)</span></td>
+            <td class="num text-right">5%</td>
+            <td class="num text-right"><strong>₹2,450</strong></td>
+            <td class="num text-right">50</td>
+            <td class="mono">180 / 35 / 4 <span class="badge badge-solid">OK</span></td>
+            <td>
+              <div class="table-actions">
+                <a class="btn btn-sm btn-primary" href="product-details.html">View / Edit</a>
+                <a class="btn btn-sm btn-ghost" href="products.html">Delete</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="mono"><a href="product-details.html">PRD-002</a><br><span style="font-size:11px;color:var(--ink-muted);">OIL-SUN-15L</span></td>
+            <td><strong>Refined Sunflower Oil 15L</strong></td>
+            <td>Edible Oils<br><span style="font-size:12px;color:var(--ink-muted);">Tin (15 L)</span></td>
+            <td class="num text-right">5%</td>
+            <td class="num text-right"><strong>₹2,180</strong></td>
+            <td class="num text-right">40</td>
+            <td class="mono">14 / 10 / 2 <span class="badge badge-dashed">Low</span></td>
+            <td>
+              <div class="table-actions">
+                <a class="btn btn-sm btn-primary" href="product-details.html">View / Edit</a>
+                <a class="btn btn-sm btn-ghost" href="products.html">Delete</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="mono"><a href="product-details.html">PRD-003</a><br><span style="font-size:11px;color:var(--ink-muted);">SPC-TUR-10K</span></td>
+            <td><strong>Turmeric Powder 10kg</strong></td>
+            <td>Spices<br><span style="font-size:12px;color:var(--ink-muted);">Bag (10 kg)</span></td>
+            <td class="num text-right">5%</td>
+            <td class="num text-right"><strong>₹1,620</strong></td>
+            <td class="num text-right">25</td>
+            <td class="mono">95 / 12 / 0 <span class="badge badge-solid">OK</span></td>
+            <td>
+              <div class="table-actions">
+                <a class="btn btn-sm btn-primary" href="product-details.html">View / Edit</a>
+                <a class="btn btn-sm btn-ghost" href="products.html">Delete</a>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    
+      </main>
+    </div>
+  </div>
+</body>
+</html>

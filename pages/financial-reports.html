@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial & GST Reports — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="accountant-dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Accountant Workspace</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+<a class="nav-link" href="accountant-dashboard.html"><span>Accountant Home</span></a>
+<div class="nav-group-label">Payments & Expenses</div>
+<a class="nav-link" href="store-payments.html"><span>Store Payments</span></a>
+<a class="nav-link" href="vendor-payments.html"><span>Vendor Payments</span></a>
+<a class="nav-link" href="delivery-payments.html"><span>Delivery Payments</span></a>
+<a class="nav-link" href="expenses.html"><span>Expenses</span></a>
+<div class="nav-group-label">Reports</div>
+<a class="nav-link active" href="financial-reports.html"><span>Financial & GST Reports</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="accountant-dashboard.html">Accountant</a>
+          <span class="crumb-sep">/</span>
+          <span>Reports</span>
+          <span class="crumb-sep">/</span>
+          <strong>Financial & GST Reports</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace"><a class="" href="dashboard.html">Wholesaler</a><a class="" href="partner-dashboard.html">Delivery Partner</a><a class="active" href="accountant-dashboard.html">Accountant</a><a class="" href="warehouse-dashboard.html">Warehouse</a></div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Financial & GST Reports</h1>
+            <p class="page-subtitle">Generate Financial Summary, GST Input/Output, and Profit & Loss reports.</p>
+          </div>
+          <div class="action-bar">
+            
+          </div>
+        </div>
+        
+    <div class="card">
+      <div class="card-header"><h2 class="card-title">Report Parameters</h2></div>
+      <div class="card-body">
+        <div class="form-grid-3">
+          <div class="field"><label>Report Type</label><select><option>Profit &amp; Loss Report</option><option>GST Summary Report</option><option>Cashflow Report</option></select></div>
+          <div class="field"><label>From Date</label><input type="date" value="2026-12-01" /></div>
+          <div class="field"><label>To Date</label><input type="date" value="2026-12-10" /></div>
+        </div>
+        <div style="margin-top:12px;" class="action-bar">
+          <a class="btn btn-primary" href="financial-reports.html">Generate Report</a>
+          <a class="btn btn-secondary" href="financial-reports.html">Download PDF</a>
+          <a class="btn btn-secondary" href="financial-reports.html">Export Excel</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="report-sheet">
+      <div class="report-sheet-head">
+        <div><h2 style="margin:0;font-size:18px;">PROFIT &amp; LOSS + GST SUMMARY</h2><div style="font-size:12px;color:var(--ink-muted);">Date Range: <span class="mono">2026-12-01</span> to <span class="mono">2026-12-10</span></div></div>
+      </div>
+      <div class="kv-grid">
+        <div class="kv-item"><div class="kv-label">Total Revenue</div><div class="kv-value mono">₹18,45,200</div></div>
+        <div class="kv-item"><div class="kv-label">COGS &amp; Purchases</div><div class="kv-value mono">₹12,94,200</div></div>
+        <div class="kv-item"><div class="kv-label">Expenses</div><div class="kv-value mono">₹98,200</div></div>
+        <div class="kv-item"><div class="kv-label">Net Profit</div><div class="kv-value mono">₹4,52,800</div></div>
+        <div class="kv-item"><div class="kv-label">Output GST</div><div class="kv-value mono">₹92,260</div></div>
+        <div class="kv-item"><div class="kv-label">Input GST</div><div class="kv-value mono">₹64,710</div></div>
+      </div>
+    </div>
+    
+      </main>
+    </div>
+  </div>
+</body>
+</html>

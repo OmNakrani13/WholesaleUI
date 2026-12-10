@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delivery Execution — WHOLESALE DESK</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <a href="partner-dashboard.html" class="brand-mark">
+          <span class="brand-square">W</span>
+          <span>WHOLESALE DESK</span>
+        </a>
+        <div class="brand-sub">Apex Wholesale Traders</div>
+      </div>
+      <div class="sidebar-role">
+        <span>Delivery Partner Workspace</span>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">My Deliveries</div>
+<a class="nav-link" href="partner-dashboard.html"><span>Assigned Deliveries</span></a>
+<a class="nav-link active" href="partner-delivery.html"><span>Active Execution</span></a>
+<a class="nav-link" href="partner-earnings.html"><span>History & Earnings</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="profile.html"><span>Profile &amp; Security</span></a>
+        <a href="notifications.html"><span>Notifications (4)</span></a>
+        <a href="../index.html"><span>Sign Out</span></a>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="partner-dashboard.html">Delivery Partner</a>
+          <span class="crumb-sep">/</span>
+          <span>Delivery Partner</span>
+          <span class="crumb-sep">/</span>
+          <strong>Delivery Execution</strong>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switcher" title="Switch Workspace"><a class="" href="dashboard.html">Wholesaler</a><a class="active" href="partner-dashboard.html">Delivery Partner</a><a class="" href="accountant-dashboard.html">Accountant</a><a class="" href="warehouse-dashboard.html">Warehouse</a></div>
+          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
+          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
+          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Delivery Execution</h1>
+            <p class="page-subtitle">Confirm pickup, verify customer OTP at drop-off, upload proof, or report a failed delivery.</p>
+          </div>
+          <div class="action-bar">
+            <a class="btn btn-secondary" href="partner-dashboard.html">← Assigned Deliveries</a>
+          </div>
+        </div>
+        
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-header"><h2 class="card-title">DEL-885 · City Grocers</h2><span class="badge badge-outline">In Transit</span></div>
+        <div class="card-body">
+          <div class="kv-grid" style="margin-bottom:14px;">
+            <div class="kv-item"><div class="kv-label">Store Address</div><div class="kv-value">MG Road, Thane West</div></div>
+            <div class="kv-item"><div class="kv-label">Contact</div><div class="kv-value mono">Priya Nair · +91 98111 22334</div></div>
+          </div>
+          <div class="table-wrap" style="margin-bottom:14px;">
+            <table>
+              <thead><tr><th>Product Name</th><th class="text-right">Quantity</th></tr></thead>
+              <tbody><tr><td>Refined Sunflower Oil 15L</td><td class="num text-right">15 Tins</td></tr></tbody>
+            </table>
+          </div>
+          <div class="action-bar">
+            <a class="btn btn-sm btn-secondary" href="partner-delivery.html">Accept Delivery</a>
+            <a class="btn btn-sm btn-secondary" href="partner-delivery.html">Confirm Pickup</a>
+            <a class="btn btn-sm btn-secondary" href="partner-delivery.html">Start Delivery</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-strong">
+        <div class="card-header"><h2 class="card-title">Verify OTP &amp; Complete</h2></div>
+        <div class="card-body">
+          <div class="form-grid" style="grid-template-columns:1fr;">
+            <div class="field"><label>Customer OTP</label><input type="text" value="6492" /></div>
+            <div class="field"><label>Delivery Proof Photo</label><div class="upload-box"><strong>pod-del-885.jpg</strong>Upload signed receipt / goods photo</div></div>
+          </div>
+          <div style="margin-top:14px;" class="action-bar">
+            <a class="btn btn-primary" href="partner-earnings.html">Verify OTP &amp; Complete Delivery</a>
+          </div>
+
+          <details class="inline-panel" style="margin-top:14px;margin-bottom:0;">
+            <summary class="btn btn-sm btn-dashed">Report Failed Delivery</summary>
+            <div class="panel-body">
+              <div class="form-grid" style="grid-template-columns:1fr;">
+                <div class="field"><label>Failure Reason</label><select><option>Store Closed</option><option>Customer Unavailable</option></select></div>
+                <div class="field"><label>Notes</label><textarea>Store closed on arrival.</textarea></div>
+              </div>
+              <div style="margin-top:10px;text-align:right;"><a class="btn btn-sm btn-primary" href="partner-earnings.html">Submit Failure Report</a></div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+    
+      </main>
+    </div>
+  </div>
+</body>
+</html>
