@@ -319,6 +319,16 @@ textarea {
   padding: 6px;
 }
 
+a.user-card {
+  border-radius: 8px;
+  color: inherit;
+}
+
+a.user-card:hover,
+a.user-card.active {
+  background: var(--navy-800);
+}
+
 .avatar {
   display: grid;
   place-items: center;
@@ -568,6 +578,33 @@ textarea {
 
 .stats-grid.cols-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.stats-grid.compact {
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stats-grid.compact .stat-card {
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+}
+
+.stats-grid.compact .stat-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+}
+
+.stats-grid.compact .stat-icon .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.stats-grid.compact .stat-value {
+  margin-top: 0;
+  font-size: 19px;
 }
 
 .stat-card {
@@ -1411,28 +1448,6 @@ select.form-control-sm {
 
 /* Status quick-tabs inside card header */
 /* Filter strip (dashboard) */
-.filter-strip {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px 20px;
-  padding: 12px 16px;
-  margin-bottom: 20px;
-}
-
-.filter-strip-group {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.filter-label {
-  color: var(--text-3);
-  font-size: 12.5px;
-  font-weight: 500;
-}
-
 .inline-field {
   display: inline-flex;
   align-items: center;
@@ -1605,20 +1620,23 @@ select.form-control-sm {
 
 .tab-radio:nth-of-type(1):checked ~ .tab-list .tab:nth-of-type(1),
 .tab-radio:nth-of-type(2):checked ~ .tab-list .tab:nth-of-type(2),
-.tab-radio:nth-of-type(3):checked ~ .tab-list .tab:nth-of-type(3) {
+.tab-radio:nth-of-type(3):checked ~ .tab-list .tab:nth-of-type(3),
+.tab-radio:nth-of-type(4):checked ~ .tab-list .tab:nth-of-type(4) {
   border-bottom-color: var(--primary);
   color: var(--primary);
 }
 
 .tab-radio:nth-of-type(1):checked ~ .tab-panels .tab-panel:nth-of-type(1),
 .tab-radio:nth-of-type(2):checked ~ .tab-panels .tab-panel:nth-of-type(2),
-.tab-radio:nth-of-type(3):checked ~ .tab-panels .tab-panel:nth-of-type(3) {
+.tab-radio:nth-of-type(3):checked ~ .tab-panels .tab-panel:nth-of-type(3),
+.tab-radio:nth-of-type(4):checked ~ .tab-panels .tab-panel:nth-of-type(4) {
   display: block;
 }
 
 .tab-radio:nth-of-type(1):focus-visible ~ .tab-list .tab:nth-of-type(1),
 .tab-radio:nth-of-type(2):focus-visible ~ .tab-list .tab:nth-of-type(2),
-.tab-radio:nth-of-type(3):focus-visible ~ .tab-list .tab:nth-of-type(3) {
+.tab-radio:nth-of-type(3):focus-visible ~ .tab-list .tab:nth-of-type(3),
+.tab-radio:nth-of-type(4):focus-visible ~ .tab-list .tab:nth-of-type(4) {
   outline: 2px solid var(--primary);
   outline-offset: -4px;
 }
@@ -2010,6 +2028,11 @@ select.form-control-sm {
   background: linear-gradient(var(--grid-line) 1px, transparent 1px) 0 0 / 100% 25%;
 }
 
+.vchart-sm .vchart-y,
+.vchart-sm .vchart-plot {
+  height: 150px;
+}
+
 .vchart-col {
   position: relative;
   flex: 1;
@@ -2280,6 +2303,17 @@ select.form-control-sm {
   height: 42px;
 }
 
+.auth-switch {
+  margin-top: 18px;
+  color: var(--text-3);
+  font-size: 13px;
+  text-align: center;
+}
+
+.auth-switch a {
+  font-weight: 600;
+}
+
 /* 19. Printable documents (invoice & bill) ------------------------------- */
 .doc-page {
   width: 210mm;
@@ -2511,7 +2545,6 @@ select.form-control-sm {
 .fs-13 { font-size: 13px; }
 .nowrap { white-space: nowrap; }
 .mt-16 { margin-top: 16px; }
-.mb-12 { margin-bottom: 12px; }
 .mb-20 { margin-bottom: 20px; }
 .ml-auto { margin-left: auto; }
 .sr-only {
@@ -2674,10 +2707,6 @@ select.form-control-sm {
     max-width: 100%;
   }
 
-  .filter-strip-group {
-    width: 100%;
-  }
-
   .hbar-item {
     grid-template-columns: minmax(0, 1fr) auto;
   }
@@ -2733,6 +2762,16 @@ select.form-control-sm {
 
   .stat-value {
     font-size: 20px;
+  }
+
+  /* Wrap tabs onto a second line so every tab stays visible on phones. */
+  .tab-list {
+    flex-wrap: wrap;
+    gap: 0;
+  }
+
+  .tab {
+    padding: 10px 12px;
   }
 }
 

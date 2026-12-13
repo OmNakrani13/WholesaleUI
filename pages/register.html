@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WholesaleDesk — wholesaler inventory and order management">
+  <title>Register · WholesaleDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand"><span class="brand-logo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></span><span class="auth-brand-name">WholesaleDesk</span></div>
+      <h1>Register</h1>
+      <form class="auth-form" action="dashboard.html" method="get">
+        <label class="form-group"><span class="form-label">Business Name</span><input type="text" class="form-control" placeholder="e.g. Apex Wholesale Traders" autocomplete="organization" required></label>
+        <label class="form-group"><span class="form-label">Owner Name</span><input type="text" class="form-control" placeholder="Full name" autocomplete="name" required></label>
+        <label class="form-group"><span class="form-label">Email Address</span><input type="email" class="form-control" placeholder="you@business.in" autocomplete="email" required></label>
+        <label class="form-group"><span class="form-label">Phone Number</span><input type="tel" class="form-control" placeholder="+91 98XXX XXXXX" autocomplete="tel" required></label>
+        <label class="form-group"><span class="form-label">Password</span><input type="password" class="form-control" placeholder="Create a password" autocomplete="new-password" required></label>
+        <label class="form-group"><span class="form-label">Confirm Password</span><input type="password" class="form-control" placeholder="Re-enter your password" autocomplete="new-password" required></label>
+        <a class="btn btn-primary btn-lg btn-block" href="dashboard.html">Register</a>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="../index.html">Login</a></p>
+    </div>
+  </main>
+</body>
+</html>

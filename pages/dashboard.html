@@ -44,7 +44,7 @@
     </div>
     </nav>
     <div class="sidebar-footer">
-      <div class="user-card"><span class="avatar">RM</span><div class="user-meta"><strong>Rajesh Mehta</strong><span>Apex Wholesale Traders</span></div></div>
+      <a class="user-card" href="profile.html" title="Profile"><span class="avatar">RM</span><span class="user-meta"><strong>Rajesh Mehta</strong><span>Apex Wholesale Traders</span></span></a>
       <a class="sidebar-logout" href="../index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>Logout</a>
     </div>
   </aside>
@@ -57,15 +57,9 @@
     <main class="content" id="main-content">
 <div class="page-header">
   <div class="page-heading"><h1 class="page-title">Dashboard</h1></div>
+  <div class="page-actions"><div class="segmented" role="radiogroup"><label class="segment"><input type="radio" name="dash-range"><span>Today</span></label><label class="segment"><input type="radio" name="dash-range"><span>This Week</span></label><label class="segment"><input type="radio" name="dash-range" checked><span>This Month</span></label><label class="segment"><input type="radio" name="dash-range"><span>This Year</span></label><label class="segment"><input type="radio" name="dash-range"><span>Custom Range</span></label></div><label class="inline-field">From <input type="date" class="form-control form-control-sm" value="2026-12-01"></label><label class="inline-field">To <input type="date" class="form-control form-control-sm" value="2026-12-13"></label></div>
 </div>
-<div class="card filter-strip">
-  <div class="filter-strip-group"><span class="filter-label">Date range</span><div class="segmented" role="radiogroup"><label class="segment"><input type="radio" name="dash-range"><span>Today</span></label><label class="segment"><input type="radio" name="dash-range"><span>This Week</span></label><label class="segment"><input type="radio" name="dash-range" checked><span>This Month</span></label><label class="segment"><input type="radio" name="dash-range"><span>This Year</span></label><label class="segment"><input type="radio" name="dash-range"><span>Custom Range</span></label></div></div>
-  <div class="filter-strip-group">
-    <label class="inline-field">From <input type="date" class="form-control form-control-sm" value="2026-12-01"></label>
-    <label class="inline-field">To <input type="date" class="form-control form-control-sm" value="2026-12-13"></label>
-  </div>
-</div>
-<div class="stats-grid">
+<div class="stats-grid compact">
   <div class="stat-card"><div class="stat-icon tone-blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16.5 9.4-9-5.19"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></div><div class="stat-body"><p class="stat-label">Total Products</p><p class="stat-value">48</p></div></div>
   <div class="stat-card"><div class="stat-icon tone-teal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><div class="stat-body"><p class="stat-label">Total Vendors</p><p class="stat-value">9</p></div></div>
   <div class="stat-card"><div class="stat-icon tone-purple"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5"/><path d="M3 9.5h18v1a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13.5V21h14v-7.5"/><path d="M10 21v-5h4v5"/></svg></div><div class="stat-body"><p class="stat-label">Total Stores</p><p class="stat-value">24</p></div></div>
@@ -77,83 +71,79 @@
 </div>
 <div class="grid-2 section">
 <section class="card">
-  <div class="card-header"><div><h2 class="card-title">Monthly Sales Overview</h2><p class="card-subtitle">2026 · December to date</p></div></div>
+  <div class="card-header"><div><h2 class="card-title">Monthly Sales Overview</h2></div><div class="card-actions"><span class="card-subtitle">2026 · Dec to date</span></div></div>
   <div class="card-body">
-<div class="vchart" role="img" aria-label="Monthly sales for 2026 in lakh rupees."><div class="vchart-y" aria-hidden="true"><span style="bottom:0%">₹0</span><span style="bottom:25%">₹5 L</span><span style="bottom:50%">₹10 L</span><span style="bottom:75%">₹15 L</span><span style="bottom:100%">₹20 L</span></div><div class="vchart-main"><div class="vchart-plot"><div class="vchart-col edge-left" data-tip="Jan 2026&#10;Sales ₹11.24 L" tabindex="0"><span class="vbar" style="height:56.2%"></span></div><div class="vchart-col" data-tip="Feb 2026&#10;Sales ₹10.38 L" tabindex="0"><span class="vbar" style="height:51.9%"></span></div><div class="vchart-col" data-tip="Mar 2026&#10;Sales ₹12.86 L" tabindex="0"><span class="vbar" style="height:64.3%"></span></div><div class="vchart-col" data-tip="Apr 2026&#10;Sales ₹11.92 L" tabindex="0"><span class="vbar" style="height:59.6%"></span></div><div class="vchart-col" data-tip="May 2026&#10;Sales ₹13.41 L" tabindex="0"><span class="vbar" style="height:67.0%"></span></div><div class="vchart-col" data-tip="Jun 2026&#10;Sales ₹12.08 L" tabindex="0"><span class="vbar" style="height:60.4%"></span></div><div class="vchart-col" data-tip="Jul 2026&#10;Sales ₹13.76 L" tabindex="0"><span class="vbar" style="height:68.8%"></span></div><div class="vchart-col" data-tip="Aug 2026&#10;Sales ₹14.62 L" tabindex="0"><span class="vbar" style="height:73.1%"></span></div><div class="vchart-col" data-tip="Sep 2026&#10;Sales ₹13.18 L" tabindex="0"><span class="vbar" style="height:65.9%"></span></div><div class="vchart-col" data-tip="Oct 2026&#10;Sales ₹16.94 L" tabindex="0"><span class="vbar" style="height:84.7%"></span></div><div class="vchart-col" data-tip="Nov 2026&#10;Sales ₹15.37 L" tabindex="0"><span class="vbar" style="height:76.8%"></span></div><div class="vchart-col edge-right" data-tip="Dec 2026&#10;Sales ₹8.05 L" tabindex="0"><span class="vbar" style="height:40.2%"></span></div></div><div class="vchart-x" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div></div>
+<div class="vchart vchart-sm" role="img" aria-label="Monthly sales for 2026 in lakh rupees."><div class="vchart-y" aria-hidden="true"><span style="bottom:0%">₹0</span><span style="bottom:25%">₹5 L</span><span style="bottom:50%">₹10 L</span><span style="bottom:75%">₹15 L</span><span style="bottom:100%">₹20 L</span></div><div class="vchart-main"><div class="vchart-plot"><div class="vchart-col edge-left" data-tip="Jan 2026&#10;Sales ₹11.24 L" tabindex="0"><span class="vbar" style="height:56.2%"></span></div><div class="vchart-col" data-tip="Feb 2026&#10;Sales ₹10.38 L" tabindex="0"><span class="vbar" style="height:51.9%"></span></div><div class="vchart-col" data-tip="Mar 2026&#10;Sales ₹12.86 L" tabindex="0"><span class="vbar" style="height:64.3%"></span></div><div class="vchart-col" data-tip="Apr 2026&#10;Sales ₹11.92 L" tabindex="0"><span class="vbar" style="height:59.6%"></span></div><div class="vchart-col" data-tip="May 2026&#10;Sales ₹13.41 L" tabindex="0"><span class="vbar" style="height:67.0%"></span></div><div class="vchart-col" data-tip="Jun 2026&#10;Sales ₹12.08 L" tabindex="0"><span class="vbar" style="height:60.4%"></span></div><div class="vchart-col" data-tip="Jul 2026&#10;Sales ₹13.76 L" tabindex="0"><span class="vbar" style="height:68.8%"></span></div><div class="vchart-col" data-tip="Aug 2026&#10;Sales ₹14.62 L" tabindex="0"><span class="vbar" style="height:73.1%"></span></div><div class="vchart-col" data-tip="Sep 2026&#10;Sales ₹13.18 L" tabindex="0"><span class="vbar" style="height:65.9%"></span></div><div class="vchart-col" data-tip="Oct 2026&#10;Sales ₹16.94 L" tabindex="0"><span class="vbar" style="height:84.7%"></span></div><div class="vchart-col" data-tip="Nov 2026&#10;Sales ₹15.37 L" tabindex="0"><span class="vbar" style="height:76.8%"></span></div><div class="vchart-col edge-right" data-tip="Dec 2026&#10;Sales ₹8.05 L" tabindex="0"><span class="vbar" style="height:40.2%"></span></div></div><div class="vchart-x" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div></div>
   </div>
 </section>
 <section class="card">
-  <div class="card-header"><div><h2 class="card-title">Purchases vs Sales</h2><p class="card-subtitle">July – December 2026</p></div></div>
+  <div class="card-header"><div><h2 class="card-title">Purchases vs Sales</h2></div><div class="card-actions"><div class="chart-legend"><span class="legend-item"><span class="legend-swatch"></span>Sales</span><span class="legend-item"><span class="legend-swatch s2"></span>Purchases</span></div></div></div>
   <div class="card-body">
-<div class="chart-legend mb-12"><span class="legend-item"><span class="legend-swatch"></span>Sales</span><span class="legend-item"><span class="legend-swatch s2"></span>Purchases</span></div><div class="vchart" role="img" aria-label="Purchases versus sales, July to December 2026, in lakh rupees."><div class="vchart-y" aria-hidden="true"><span style="bottom:0%">₹0</span><span style="bottom:25%">₹5 L</span><span style="bottom:50%">₹10 L</span><span style="bottom:75%">₹15 L</span><span style="bottom:100%">₹20 L</span></div><div class="vchart-main"><div class="vchart-plot"><div class="vchart-col grouped edge-left" data-tip="Jul 2026&#10;Sales ₹13.76 L&#10;Purchases ₹11.58 L" tabindex="0"><span class="vbar" style="height:68.8%"></span><span class="vbar s2" style="height:57.9%"></span></div><div class="vchart-col grouped" data-tip="Aug 2026&#10;Sales ₹14.62 L&#10;Purchases ₹12.94 L" tabindex="0"><span class="vbar" style="height:73.1%"></span><span class="vbar s2" style="height:64.7%"></span></div><div class="vchart-col grouped" data-tip="Sep 2026&#10;Sales ₹13.18 L&#10;Purchases ₹10.82 L" tabindex="0"><span class="vbar" style="height:65.9%"></span><span class="vbar s2" style="height:54.1%"></span></div><div class="vchart-col grouped" data-tip="Oct 2026&#10;Sales ₹16.94 L&#10;Purchases ₹15.26 L" tabindex="0"><span class="vbar" style="height:84.7%"></span><span class="vbar s2" style="height:76.3%"></span></div><div class="vchart-col grouped" data-tip="Nov 2026&#10;Sales ₹15.37 L&#10;Purchases ₹12.41 L" tabindex="0"><span class="vbar" style="height:76.8%"></span><span class="vbar s2" style="height:62.0%"></span></div><div class="vchart-col grouped edge-right" data-tip="Dec 2026&#10;Sales ₹8.05 L&#10;Purchases ₹9.23 L" tabindex="0"><span class="vbar" style="height:40.2%"></span><span class="vbar s2" style="height:46.2%"></span></div></div><div class="vchart-x" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div></div>
+<div class="vchart vchart-sm" role="img" aria-label="Purchases versus sales, July to December 2026, in lakh rupees."><div class="vchart-y" aria-hidden="true"><span style="bottom:0%">₹0</span><span style="bottom:25%">₹5 L</span><span style="bottom:50%">₹10 L</span><span style="bottom:75%">₹15 L</span><span style="bottom:100%">₹20 L</span></div><div class="vchart-main"><div class="vchart-plot"><div class="vchart-col grouped edge-left" data-tip="Jul 2026&#10;Sales ₹13.76 L&#10;Purchases ₹11.58 L" tabindex="0"><span class="vbar" style="height:68.8%"></span><span class="vbar s2" style="height:57.9%"></span></div><div class="vchart-col grouped" data-tip="Aug 2026&#10;Sales ₹14.62 L&#10;Purchases ₹12.94 L" tabindex="0"><span class="vbar" style="height:73.1%"></span><span class="vbar s2" style="height:64.7%"></span></div><div class="vchart-col grouped" data-tip="Sep 2026&#10;Sales ₹13.18 L&#10;Purchases ₹10.82 L" tabindex="0"><span class="vbar" style="height:65.9%"></span><span class="vbar s2" style="height:54.1%"></span></div><div class="vchart-col grouped" data-tip="Oct 2026&#10;Sales ₹16.94 L&#10;Purchases ₹15.26 L" tabindex="0"><span class="vbar" style="height:84.7%"></span><span class="vbar s2" style="height:76.3%"></span></div><div class="vchart-col grouped" data-tip="Nov 2026&#10;Sales ₹15.37 L&#10;Purchases ₹12.41 L" tabindex="0"><span class="vbar" style="height:76.8%"></span><span class="vbar s2" style="height:62.0%"></span></div><div class="vchart-col grouped edge-right" data-tip="Dec 2026&#10;Sales ₹8.05 L&#10;Purchases ₹9.23 L" tabindex="0"><span class="vbar" style="height:40.2%"></span><span class="vbar s2" style="height:46.2%"></span></div></div><div class="vchart-x" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div></div></div>
   </div>
 </section>
 </div>
-<div class="grid-2 section">
-<section class="card">
-  <div class="card-header"><div><h2 class="card-title">Recent Purchase Orders</h2></div></div>
+<section class="card"><div class="tabs"><input type="radio" name="dash-tabs" id="dash-tabs-0" class="tab-radio" checked><input type="radio" name="dash-tabs" id="dash-tabs-1" class="tab-radio"><input type="radio" name="dash-tabs" id="dash-tabs-2" class="tab-radio"><input type="radio" name="dash-tabs" id="dash-tabs-3" class="tab-radio">
+<div class="tab-list" role="tablist"><label for="dash-tabs-0" class="tab" role="tab">Recent Purchase Orders</label><label for="dash-tabs-1" class="tab" role="tab">Recent Store Orders</label><label for="dash-tabs-2" class="tab" role="tab">Low-Stock Products</label><label for="dash-tabs-3" class="tab" role="tab">Pending Backorders</label></div>
+<div class="tab-panels">
+<section class="tab-panel" role="tabpanel">
   <div class="table-wrap">
     <table class="table table-compact">
-    <thead><tr><th>PO Number</th><th class="wrap">Vendor</th><th class="text-right">Amount</th><th>Status</th></tr></thead>
+    <thead><tr><th>PO Number</th><th>Vendor</th><th class="text-right">Amount</th><th>Status</th></tr></thead>
     <tbody>
-      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0091</a></td><td class="wrap">Brahmaputra Tea Estates</td><td class="text-right">₹58,275.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
-      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0090</a></td><td class="wrap">Shree Ganesh Agro Foods</td><td class="text-right">₹2,82,198.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
-      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0089</a></td><td class="wrap">Annapurna Grains & Flour Mills</td><td class="text-right">₹1,18,965.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
-      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0088</a></td><td class="wrap">Rasoi Spices & Masala Co.</td><td class="text-right">₹75,967.50</td><td><span class="badge badge-success">Received</span></td></tr>
-      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0087</a></td><td class="wrap">Kaveri Edible Oils Pvt. Ltd.</td><td class="text-right">₹2,01,201.00</td><td><span class="badge badge-orange">Partially Received</span></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0091</a></td><td>Brahmaputra Tea Estates</td><td class="text-right">₹58,275.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0090</a></td><td>Shree Ganesh Agro Foods</td><td class="text-right">₹2,82,198.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0089</a></td><td>Annapurna Grains & Flour Mills</td><td class="text-right">₹1,18,965.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0088</a></td><td>Rasoi Spices & Masala Co.</td><td class="text-right">₹75,967.50</td><td><span class="badge badge-success">Received</span></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0087</a></td><td>Kaveri Edible Oils Pvt. Ltd.</td><td class="text-right">₹2,01,201.00</td><td><span class="badge badge-orange">Partially Received</span></td></tr>
     </tbody>
     </table>
   </div>
 </section>
-<section class="card">
-  <div class="card-header"><div><h2 class="card-title">Recent Store Orders</h2></div></div>
+<section class="tab-panel" role="tabpanel">
   <div class="table-wrap">
     <table class="table table-compact">
-    <thead><tr><th>Order Number</th><th class="wrap">Store</th><th class="text-right">Amount</th><th>Status</th></tr></thead>
+    <thead><tr><th>Order Number</th><th>Store</th><th class="text-right">Amount</th><th>Status</th></tr></thead>
     <tbody>
-      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0151</a></td><td class="wrap">Daily Needs Mart</td><td class="text-right">₹35,861.76</td><td><span class="badge badge-warning">Pending</span></td></tr>
-      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0150</a></td><td class="wrap">Patel Provision Mart</td><td class="text-right">₹6,651.75</td><td><span class="badge badge-warning">Pending</span></td></tr>
-      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0149</a></td><td class="wrap">City Mart Grocers</td><td class="text-right">₹32,844.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
-      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0148</a></td><td class="wrap">Krishna General Stores</td><td class="text-right">₹92,605.59</td><td><span class="badge badge-warning">Pending</span></td></tr>
-      <tr><td><a class="text-link" href="store-order-partial.html">SO-2026-0147</a></td><td class="wrap">Om Sai Traders</td><td class="text-right">₹27,878.30</td><td><span class="badge badge-success">Delivered</span></td></tr>
+      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0151</a></td><td>Daily Needs Mart</td><td class="text-right">₹35,861.76</td><td><span class="badge badge-warning">Pending</span></td></tr>
+      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0150</a></td><td>Patel Provision Mart</td><td class="text-right">₹6,651.75</td><td><span class="badge badge-warning">Pending</span></td></tr>
+      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0149</a></td><td>City Mart Grocers</td><td class="text-right">₹32,844.00</td><td><span class="badge badge-warning">Pending</span></td></tr>
+      <tr><td><a class="text-link" href="store-order-details.html">SO-2026-0148</a></td><td>Krishna General Stores</td><td class="text-right">₹92,605.59</td><td><span class="badge badge-warning">Pending</span></td></tr>
+      <tr><td><a class="text-link" href="store-order-partial.html">SO-2026-0147</a></td><td>Om Sai Traders</td><td class="text-right">₹27,878.30</td><td><span class="badge badge-success">Delivered</span></td></tr>
     </tbody>
     </table>
   </div>
 </section>
-</div>
-<div class="grid-2">
-<section class="card">
-  <div class="card-header"><div><h2 class="card-title">Low-Stock Products</h2></div></div>
+<section class="tab-panel" role="tabpanel">
   <div class="table-wrap">
     <table class="table table-compact">
-    <thead><tr><th>SKU</th><th class="wrap">Product</th><th class="text-right">Available</th><th>Status</th></tr></thead>
+    <thead><tr><th>SKU</th><th>Product</th><th class="text-right">Available Stock</th><th>Status</th></tr></thead>
     <tbody>
-      <tr><td><span class="mono">OIL-MST-01</span></td><td class="wrap">Kachi Ghani Mustard Oil (1 L)</td><td class="text-right">0</td><td><span class="badge badge-danger">Out of Stock</span></td></tr>
-      <tr><td><span class="mono">HMC-DET-01</span></td><td class="wrap">Detergent Powder (1 kg)</td><td class="text-right">0</td><td><span class="badge badge-danger">Out of Stock</span></td></tr>
-      <tr><td><span class="mono">SPC-TRM-200</span></td><td class="wrap">Turmeric Powder (200 g)</td><td class="text-right">8</td><td><span class="badge badge-warning">Low Stock</span></td></tr>
-      <tr><td><span class="mono">FLR-ATA-10</span></td><td class="wrap">Chakki Fresh Atta (10 kg)</td><td class="text-right">12</td><td><span class="badge badge-warning">Low Stock</span></td></tr>
-      <tr><td><span class="mono">BEV-GRT-100</span></td><td class="wrap">Green Tea (100 g)</td><td class="text-right">14</td><td><span class="badge badge-warning">Low Stock</span></td></tr>
-      <tr><td><span class="mono">OIL-SNF-15</span></td><td class="wrap">Refined Sunflower Oil (15 L)</td><td class="text-right">18</td><td><span class="badge badge-warning">Low Stock</span></td></tr>
+      <tr><td><span class="mono">OIL-MST-01</span></td><td>Kachi Ghani Mustard Oil (1 L)</td><td class="text-right">0</td><td><span class="badge badge-danger">Out of Stock</span></td></tr>
+      <tr><td><span class="mono">HMC-DET-01</span></td><td>Detergent Powder (1 kg)</td><td class="text-right">0</td><td><span class="badge badge-danger">Out of Stock</span></td></tr>
+      <tr><td><span class="mono">SPC-TRM-200</span></td><td>Turmeric Powder (200 g)</td><td class="text-right">8</td><td><span class="badge badge-warning">Low Stock</span></td></tr>
+      <tr><td><span class="mono">FLR-ATA-10</span></td><td>Chakki Fresh Atta (10 kg)</td><td class="text-right">12</td><td><span class="badge badge-warning">Low Stock</span></td></tr>
+      <tr><td><span class="mono">BEV-GRT-100</span></td><td>Green Tea (100 g)</td><td class="text-right">14</td><td><span class="badge badge-warning">Low Stock</span></td></tr>
     </tbody>
     </table>
   </div>
 </section>
-<section class="card">
-  <div class="card-header"><div><h2 class="card-title">Pending Backorders</h2></div></div>
+<section class="tab-panel" role="tabpanel">
   <div class="table-wrap">
     <table class="table table-compact">
-    <thead><tr><th>Backorder</th><th class="wrap">Store</th><th class="text-right">Remaining Qty</th><th class="text-right">Amount</th></tr></thead>
+    <thead><tr><th>Backorder</th><th>Store</th><th class="text-right">Remaining Qty</th><th class="text-right">Amount</th></tr></thead>
     <tbody>
-      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0024</a></td><td class="wrap">Fresh Basket Supermarket</td><td class="text-right">40</td><td class="text-right">₹2,800.00</td></tr>
-      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0023</a></td><td class="wrap">Patel Provision Mart</td><td class="text-right">20</td><td class="text-right">₹1,500.00</td></tr>
-      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0022</a></td><td class="wrap">Laxmi Super Bazaar</td><td class="text-right">90</td><td class="text-right">₹16,380.00</td></tr>
-      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0021</a></td><td class="wrap">Krishna General Stores</td><td class="text-right">80</td><td class="text-right">₹19,350.00</td></tr>
+      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0024</a></td><td>Fresh Basket Supermarket</td><td class="text-right">40</td><td class="text-right">₹2,800.00</td></tr>
+      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0023</a></td><td>Patel Provision Mart</td><td class="text-right">20</td><td class="text-right">₹1,500.00</td></tr>
+      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0022</a></td><td>Laxmi Super Bazaar</td><td class="text-right">90</td><td class="text-right">₹16,380.00</td></tr>
+      <tr><td><a class="text-link" href="backorder-details.html">BO-2026-0021</a></td><td>Krishna General Stores</td><td class="text-right">80</td><td class="text-right">₹19,350.00</td></tr>
     </tbody>
-    <tfoot><tr><td>Total</td><td class="wrap"></td><td class="text-right">230</td><td class="text-right">₹40,030.00</td></tr></tfoot>
+    <tfoot><tr><td>Total</td><td></td><td class="text-right">230</td><td class="text-right">₹40,030.00</td></tr></tfoot>
     </table>
   </div>
 </section>
 </div>
+</div></section>
     </main>
   </div>
 
