@@ -1,211 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Products — WHOLESALE DESK</title>
-  <link rel="stylesheet" href="../styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WholesaleDesk — wholesaler inventory and order management">
+  <title>Products · WholesaleDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar">
-      <div class="sidebar-brand">
-        <a href="dashboard.html" class="brand-mark">
-          <span class="brand-square">W</span>
-          <span>WHOLESALE DESK</span>
-        </a>
-        <div class="brand-sub">Apex Wholesale Traders</div>
-      </div>
-      <div class="sidebar-role">
-        <span>Wholesaler Workspace</span>
-      </div>
-      <nav class="sidebar-nav">
-        <div class="nav-group-label">Overview</div>
-<a class="nav-link" href="dashboard.html"><span>Dashboard</span></a>
-<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
-<div class="nav-group-label">Users</div>
-<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
-<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
-<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
-<div class="nav-group-label">Directory</div>
-<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
-<a class="nav-link active" href="products.html"><span>Products</span></a>
-<a class="nav-link" href="stores.html"><span>Stores</span></a>
-<a class="nav-link" href="vendors.html"><span>Vendors</span></a>
-<div class="nav-group-label">Supply & Stock</div>
-<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
-<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
-<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
-<div class="nav-group-label">Orders & Dispatch</div>
-<a class="nav-link" href="orders.html"><span>Store Orders</span></a>
-<a class="nav-link" href="deliveries.html"><span>Deliveries</span></a>
-      </nav>
-      <div class="sidebar-footer">
-        <a href="profile.html"><span>Profile &amp; Security</span></a>
-        <a href="notifications.html"><span>Notifications (4)</span></a>
-        <a href="../index.html"><span>Sign Out</span></a>
-      </div>
-    </aside>
-    <div class="main-area">
-      <header class="topbar">
-        <div class="topbar-left">
-          <a href="dashboard.html">Wholesaler</a>
-          <span class="crumb-sep">/</span>
-          <span>Directory</span>
-          <span class="crumb-sep">/</span>
-          <strong>Products</strong>
-        </div>
-        <div class="topbar-right">
-          <div class="role-switcher" title="Switch Workspace"><a class="active" href="dashboard.html">Wholesaler</a><a class="" href="partner-dashboard.html">Delivery Partner</a><a class="" href="accountant-dashboard.html">Accountant</a><a class="" href="warehouse-dashboard.html">Warehouse</a></div>
-          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
-          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
-          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
-        </div>
-      </header>
-      <main class="content">
-        <div class="page-header">
-          <div>
-            <h1 class="page-title">Products</h1>
-            <p class="page-subtitle">View product fields, create new products, edit all attributes, or delete items from your catalog.</p>
-          </div>
-          <div class="action-bar">
-            <a class="btn btn-secondary" href="inventory.html">Open Inventory</a>
-            <a class="btn btn-primary" href="products.html">+ New Product</a>
-          </div>
-        </div>
-
-    <div class="card card-strong">
-      <div class="card-header">
-        <div>
-          <h2 class="card-title">Product Record &amp; Editor · PRD-001 (Basmati Rice Premium 25kg)</h2>
-        </div>
-        <div class="action-bar">
-          <span class="badge badge-solid">Active</span>
-          <span class="badge badge-outline">Stock: 180 Avail / 35 Res / 4 Dmg</span>
-        </div>
-      </div>
-      <div class="card-body">
-        <div class="form-grid-3">
-          <div class="field"><label>Product ID</label><input type="text" value="PRD-001" readonly /></div>
-          <div class="field span-2"><label>Product Name</label><input type="text" value="Basmati Rice Premium 25kg" /></div>
-          <div class="field"><label>SKU</label><input type="text" value="GRN-BAS-25K" /></div>
-          <div class="field">
-            <label>Category</label>
-            <select>
-              <option selected>Grains &amp; Pulses</option>
-              <option>Edible Oils</option>
-              <option>Spices</option>
-              <option>Beverages</option>
-              <option>Dairy &amp; Staples</option>
-            </select>
-          </div>
-          <div class="field">
-            <label>Unit</label>
-            <select>
-              <option selected>Bag (25 kg)</option>
-              <option>Tin (15 L)</option>
-              <option>Box (24 pcs)</option>
-              <option>Kg</option>
-              <option>Litre</option>
-            </select>
-          </div>
-          <div class="field"><label>GST Tax Rate (%)</label><input type="number" value="5" /></div>
-          <div class="field"><label>Selling Price (₹)</label><input type="number" value="2450" /></div>
-          <div class="field"><label>Minimum Stock Level</label><input type="number" value="50" /></div>
-          <div class="field">
-            <label>Product Status</label>
-            <select>
-              <option selected>Active</option>
-              <option>Inactive</option>
-            </select>
-          </div>
-          <div class="field span-2"><label>Available Stock</label><input type="text" value="180 Bags (OK)" readonly /></div>
-          <div class="field span-3"><label>Description</label><textarea>Long-grain aged basmati rice packed in 25kg moisture-resistant PP bags for wholesale grocery and catering stores.</textarea></div>
-        </div>
-      </div>
-      <div class="card-footer">
-        <a class="btn btn-ghost" href="products.html" style="margin-right:auto;">Delete Product</a>
-        <a class="btn btn-secondary" href="product-details.html">Stock &amp; History →</a>
-        <a class="btn btn-secondary" href="products.html">Save as New Product</a>
-        <a class="btn btn-primary" href="products.html">Update Product</a>
-      </div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" tabindex="-1">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="sidebar-brand" href="dashboard.html"><span class="brand-logo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></span><span class="brand-text"><span class="brand-name">WholesaleDesk</span><span class="brand-tag">Apex Wholesale Traders</span></span></a>
+    <nav class="sidebar-nav">
+    <div class="nav-section">
+      <p class="nav-section-title">Overview</p>
+      <a class="nav-link" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></a>
     </div>
-
-    <div class="toolbar">
-      <div class="toolbar-group">
-        <input class="input-inline" type="text" placeholder="Search ID, product name, SKU..." />
-        <select style="max-width:170px;"><option>All Categories</option><option>Grains &amp; Pulses</option><option>Edible Oils</option><option>Spices</option></select>
-        <select style="max-width:160px;"><option>All Stock Levels</option><option>In Stock</option><option>Low Stock</option></select>
-        <a class="btn btn-secondary btn-sm" href="products.html">Filter</a>
-      </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Inventory Management</p>
+      <a class="nav-link active" href="products.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16.5 9.4-9-5.19"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg><span>Products</span></a>
+      <a class="nav-link" href="inventory.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg><span>Inventory</span></a>
     </div>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>ID / SKU</th>
-            <th>Product Name</th>
-            <th>Category &amp; Unit</th>
-            <th class="text-right">GST</th>
-            <th class="text-right">Selling Price</th>
-            <th class="text-right">Min Stock</th>
-            <th>Stock (Avail / Res / Dmg)</th>
-            <th>CRUD Actions</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="mono"><a href="product-details.html">PRD-001</a><br><span style="font-size:11px;color:var(--ink-muted);">GRN-BAS-25K</span></td>
-            <td><strong>Basmati Rice Premium 25kg</strong></td>
-            <td>Grains &amp; Pulses<br><span style="font-size:12px;color:var(--ink-muted);">Bag (25 kg)</span></td>
-            <td class="num text-right">5%</td>
-            <td class="num text-right"><strong>₹2,450</strong></td>
-            <td class="num text-right">50</td>
-            <td class="mono">180 / 35 / 4 <span class="badge badge-solid">OK</span></td>
-            <td>
-              <div class="table-actions">
-                <a class="btn btn-sm btn-primary" href="product-details.html">View / Edit</a>
-                <a class="btn btn-sm btn-ghost" href="products.html">Delete</a>
-              </div>
-            </td>
-          </tr>
-          <tr>
-            <td class="mono"><a href="product-details.html">PRD-002</a><br><span style="font-size:11px;color:var(--ink-muted);">OIL-SUN-15L</span></td>
-            <td><strong>Refined Sunflower Oil 15L</strong></td>
-            <td>Edible Oils<br><span style="font-size:12px;color:var(--ink-muted);">Tin (15 L)</span></td>
-            <td class="num text-right">5%</td>
-            <td class="num text-right"><strong>₹2,180</strong></td>
-            <td class="num text-right">40</td>
-            <td class="mono">14 / 10 / 2 <span class="badge badge-dashed">Low</span></td>
-            <td>
-              <div class="table-actions">
-                <a class="btn btn-sm btn-primary" href="product-details.html">View / Edit</a>
-                <a class="btn btn-sm btn-ghost" href="products.html">Delete</a>
-              </div>
-            </td>
-          </tr>
-          <tr>
-            <td class="mono"><a href="product-details.html">PRD-003</a><br><span style="font-size:11px;color:var(--ink-muted);">SPC-TUR-10K</span></td>
-            <td><strong>Turmeric Powder 10kg</strong></td>
-            <td>Spices<br><span style="font-size:12px;color:var(--ink-muted);">Bag (10 kg)</span></td>
-            <td class="num text-right">5%</td>
-            <td class="num text-right"><strong>₹1,620</strong></td>
-            <td class="num text-right">25</td>
-            <td class="mono">95 / 12 / 0 <span class="badge badge-solid">OK</span></td>
-            <td>
-              <div class="table-actions">
-                <a class="btn btn-sm btn-primary" href="product-details.html">View / Edit</a>
-                <a class="btn btn-sm btn-ghost" href="products.html">Delete</a>
-              </div>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+    <div class="nav-section">
+      <p class="nav-section-title">Purchase Management</p>
+      <a class="nav-link" href="vendors.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Vendors</span></a>
+      <a class="nav-link" href="purchase-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg><span>Purchase Orders</span></a>
     </div>
-    
-      </main>
+    <div class="nav-section">
+      <p class="nav-section-title">Sales Management</p>
+      <a class="nav-link" href="stores.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5"/><path d="M3 9.5h18v1a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13.5V21h14v-7.5"/><path d="M10 21v-5h4v5"/></svg><span>Stores</span></a>
+      <a class="nav-link" href="store-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span>Store Orders</span></a>
+      <a class="nav-link" href="backorders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Backorders</span></a>
+      <a class="nav-link" href="sales.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.67 0 6.67-10 0-10"/></svg><span>Sales</span></a>
     </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Reports</p>
+      <a class="nav-link" href="sales-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>Sales Reports</span></a>
+      <a class="nav-link" href="invoice-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg><span>Invoice Reports</span></a>
+      <a class="nav-link" href="bill-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8H8"/><path d="M16 12H8"/><path d="M13 16H8"/></svg><span>Bill Reports</span></a>
+    </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-card"><span class="avatar">RM</span><div class="user-meta"><strong>Rajesh Mehta</strong><span>Apex Wholesale Traders</span></div></div>
+      <a class="sidebar-logout" href="../index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>Logout</a>
+    </div>
+  </aside>
+  <label for="nav-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+  <div class="main">
+    <header class="topbar">
+      <label for="nav-toggle" class="menu-toggle" title="Menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg><span class="sr-only">Toggle navigation</span></label>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="dashboard.html">Home</a></li><li><span>Inventory Management</span></li><li><span aria-current="page">Products</span></li></ol></nav>
+    </header>
+    <main class="content" id="main-content">
+<div class="page-header">
+  <div class="page-heading"><h1 class="page-title">Products</h1></div>
+  <div class="page-actions"><a class="btn btn-primary" href="#add-product"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Add Product</a></div>
+</div>
+<section class="card">
+  <div class="toolbar"><div class="search-field"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" class="form-control" placeholder="Search by product name or SKU" aria-label="Search by product name or SKU"></div><select class="form-control" aria-label="Category"><option selected>All Categories</option><option>Grains & Pulses</option><option>Edible Oils</option><option>Sugar & Salt</option><option>Flour & Rava</option><option>Beverages</option><option>Spices</option><option>Biscuits & Snacks</option><option>Home Care</option><option>Personal Care</option></select></div>
+  <div class="table-wrap">
+    <table class="table">
+    <thead><tr><th>Product ID</th><th>SKU</th><th>Product Name</th><th>Category</th><th>Unit</th><th class="text-right">Selling Price</th><th>Status</th><th class="col-actions">Actions</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono">PRD-1001</span></td><td><span class="mono">GRN-BSM-25</span></td><td>Premium Basmati Rice (25 kg)</td><td>Grains & Pulses</td><td>Bag</td><td class="text-right">₹2,450.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1002</span></td><td><span class="mono">GRN-TDL-01</span></td><td>Toor Dal (1 kg)</td><td>Grains & Pulses</td><td>Packet</td><td class="text-right">₹135.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1003</span></td><td><span class="mono">OIL-SNF-15</span></td><td>Refined Sunflower Oil (15 L)</td><td>Edible Oils</td><td>Tin</td><td class="text-right">₹2,050.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1004</span></td><td><span class="mono">OIL-MST-01</span></td><td>Kachi Ghani Mustard Oil (1 L)</td><td>Edible Oils</td><td>Bottle</td><td class="text-right">₹182.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1005</span></td><td><span class="mono">SUG-WHT-50</span></td><td>White Sugar (50 kg)</td><td>Sugar & Salt</td><td>Bag</td><td class="text-right">₹2,200.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1006</span></td><td><span class="mono">SLT-IOD-01</span></td><td>Iodised Salt (1 kg)</td><td>Sugar & Salt</td><td>Packet</td><td class="text-right">₹24.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1007</span></td><td><span class="mono">FLR-ATA-10</span></td><td>Chakki Fresh Atta (10 kg)</td><td>Flour & Rava</td><td>Bag</td><td class="text-right">₹420.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1008</span></td><td><span class="mono">BEV-TEA-500</span></td><td>Assam CTC Tea (500 g)</td><td>Beverages</td><td>Packet</td><td class="text-right">₹245.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1009</span></td><td><span class="mono">SPC-TRM-200</span></td><td>Turmeric Powder (200 g)</td><td>Spices</td><td>Packet</td><td class="text-right">₹52.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1010</span></td><td><span class="mono">HMC-DET-01</span></td><td>Detergent Powder (1 kg)</td><td>Home Care</td><td>Packet</td><td class="text-right">₹105.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1011</span></td><td><span class="mono">SNK-GLB-48</span></td><td>Glucose Biscuits (Carton of 48)</td><td>Biscuits & Snacks</td><td>Carton</td><td class="text-right">₹480.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1012</span></td><td><span class="mono">PRC-SDL-04</span></td><td>Sandal Bath Soap (Pack of 4)</td><td>Personal Care</td><td>Pack</td><td class="text-right">₹150.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1013</span></td><td><span class="mono">GRN-MNG-01</span></td><td>Moong Dal (1 kg)</td><td>Grains & Pulses</td><td>Packet</td><td class="text-right">₹130.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1014</span></td><td><span class="mono">GRN-CHD-01</span></td><td>Chana Dal (1 kg)</td><td>Grains & Pulses</td><td>Packet</td><td class="text-right">₹112.00</td><td><span class="badge badge-success">Active</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a><a class="link-btn danger" href="#deactivate-product">Deactivate</a></div></td></tr>
+      <tr><td><span class="mono">PRD-1015</span></td><td><span class="mono">SNK-CRM-24</span></td><td>Cream Biscuits (Carton of 24)</td><td>Biscuits & Snacks</td><td>Carton</td><td class="text-right">₹430.00</td><td><span class="badge badge-neutral">Inactive</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#view-product">View</a><a class="link-btn" href="#edit-product">Edit</a></div></td></tr>
+    </tbody>
+    </table>
   </div>
+  <div class="pagination-bar"><span>Showing <strong>1–15</strong> of <strong>48</strong> products</span><nav class="pagination" aria-label="Pagination"><a class="page-link disabled" href="#" aria-label="Previous page">‹</a><a class="page-link active" href="?page=1" aria-current="page">1</a><a class="page-link" href="?page=2">2</a><a class="page-link" href="?page=3">3</a><a class="page-link" href="?page=4">4</a><a class="page-link" href="?page=2" aria-label="Next page">›</a></nav></div>
+</section>
+    </main>
+  </div>
+<div class="modal" id="add-product" role="dialog" aria-modal="true" aria-labelledby="add-product-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog modal-lg">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="add-product-title">Add Product</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<div class="form-grid"><label class="form-group span-full"><span class="form-label">Product Name <span class="req">*</span></span><input type="text" class="form-control" name="name" placeholder="e.g. Premium Basmati Rice (25 kg)"></label><label class="form-group"><span class="form-label">SKU <span class="req">*</span></span><input type="text" class="form-control mono" name="sku" placeholder="e.g. GRN-BSM-25"></label><label class="form-group"><span class="form-label">Category <span class="req">*</span></span><select class="form-control" name="category"><option selected>Select category</option><option>Grains & Pulses</option><option>Edible Oils</option><option>Sugar & Salt</option><option>Flour & Rava</option><option>Beverages</option><option>Spices</option><option>Biscuits & Snacks</option><option>Home Care</option><option>Personal Care</option></select></label><label class="form-group"><span class="form-label">Unit <span class="req">*</span></span><select class="form-control" name="unit"><option selected>Select unit</option><option>Bag</option><option>Packet</option><option>Bottle</option><option>Tin</option><option>Can</option><option>Pouch</option><option>Carton</option><option>Pack</option><option>Piece</option><option>Tube</option><option>Kg</option><option>Litre</option></select></label><label class="form-group"><span class="form-label">Default Selling Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="selling_price" placeholder="0.00" inputmode="decimal"></span></label><label class="form-group span-full"><span class="form-label">Description</span><textarea class="form-control" rows="3" name="description" placeholder="Product description"></textarea></label></div>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Cancel</a><a class="btn btn-primary" href="#close">Save Product</a></div>
+  </div>
+</div>
+<div class="modal" id="edit-product" role="dialog" aria-modal="true" aria-labelledby="edit-product-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog modal-lg">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="edit-product-title">Edit Product</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<div class="form-grid"><label class="form-group span-full"><span class="form-label">Product Name <span class="req">*</span></span><input type="text" class="form-control" name="name" value="Premium Basmati Rice (25 kg)" placeholder="e.g. Premium Basmati Rice (25 kg)"></label><label class="form-group"><span class="form-label">SKU <span class="req">*</span></span><input type="text" class="form-control mono" name="sku" value="GRN-BSM-25" placeholder="e.g. GRN-BSM-25"></label><label class="form-group"><span class="form-label">Category <span class="req">*</span></span><select class="form-control" name="category"><option>Select category</option><option selected>Grains & Pulses</option><option>Edible Oils</option><option>Sugar & Salt</option><option>Flour & Rava</option><option>Beverages</option><option>Spices</option><option>Biscuits & Snacks</option><option>Home Care</option><option>Personal Care</option></select></label><label class="form-group"><span class="form-label">Unit <span class="req">*</span></span><select class="form-control" name="unit"><option>Select unit</option><option selected>Bag</option><option>Packet</option><option>Bottle</option><option>Tin</option><option>Can</option><option>Pouch</option><option>Carton</option><option>Pack</option><option>Piece</option><option>Tube</option><option>Kg</option><option>Litre</option></select></label><label class="form-group"><span class="form-label">Default Selling Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="selling_price" value="2450.00" placeholder="0.00" inputmode="decimal"></span></label><label class="form-group span-full"><span class="form-label">Description</span><textarea class="form-control" rows="3" name="description" placeholder="Product description">Aged extra-long grain basmati rice packed in 25 kg laminated PP bags.</textarea></label></div>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Cancel</a><a class="btn btn-primary" href="#close">Save Changes</a></div>
+  </div>
+</div>
+<div class="modal" id="view-product" role="dialog" aria-modal="true" aria-labelledby="view-product-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog modal-lg">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="view-product-title">Product Details</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<dl class="detail-grid cols-2"><div class="detail-item"><dt>Product ID</dt><dd>PRD-1001</dd></div><div class="detail-item"><dt>SKU</dt><dd><span class="mono">GRN-BSM-25</span></dd></div><div class="detail-item"><dt>Product Name</dt><dd>Premium Basmati Rice (25 kg)</dd></div><div class="detail-item"><dt>Category</dt><dd>Grains & Pulses</dd></div><div class="detail-item"><dt>Unit</dt><dd>Bag</dd></div><div class="detail-item"><dt>Selling Price</dt><dd>₹2,450.00</dd></div><div class="detail-item"><dt>Status</dt><dd><span class="badge badge-success">Active</span></dd></div><div class="detail-item"><dt>Description</dt><dd>Aged extra-long grain basmati rice packed in 25 kg laminated PP bags.</dd></div></dl>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Close</a></div>
+  </div>
+</div>
+<div class="modal" id="deactivate-product" role="dialog" aria-modal="true" aria-labelledby="deactivate-product-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog modal-sm">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="deactivate-product-title">Deactivate Product</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<p class="fs-13">Deactivate <strong>Premium Basmati Rice (25 kg)</strong> (GRN-BSM-25)?</p>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Go Back</a><a class="btn btn-danger" href="#close">Deactivate</a></div>
+  </div>
+</div>
 </body>
 </html>

@@ -1,117 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vendor Details & Products — WHOLESALE DESK</title>
-  <link rel="stylesheet" href="../styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WholesaleDesk — wholesaler inventory and order management">
+  <title>Kaveri Edible Oils Pvt. Ltd. · WholesaleDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar">
-      <div class="sidebar-brand">
-        <a href="dashboard.html" class="brand-mark">
-          <span class="brand-square">W</span>
-          <span>WHOLESALE DESK</span>
-        </a>
-        <div class="brand-sub">Apex Wholesale Traders</div>
-      </div>
-      <div class="sidebar-role">
-        <span>Wholesaler Workspace</span>
-      </div>
-      <nav class="sidebar-nav">
-        <div class="nav-group-label">Overview</div>
-<a class="nav-link" href="dashboard.html"><span>Dashboard</span></a>
-<a class="nav-link" href="reports.html"><span>Analytics & Reports</span></a>
-<div class="nav-group-label">Users</div>
-<a class="nav-link" href="delivery-partners.html"><span>Delivery Partners</span></a>
-<a class="nav-link" href="accountants.html"><span>Accountants</span></a>
-<a class="nav-link" href="warehouse-managers.html"><span>Warehouse Managers</span></a>
-<div class="nav-group-label">Directory</div>
-<a class="nav-link" href="warehouses.html"><span>Warehouses</span></a>
-<a class="nav-link" href="products.html"><span>Products</span></a>
-<a class="nav-link" href="stores.html"><span>Stores</span></a>
-<a class="nav-link active" href="vendors.html"><span>Vendors</span></a>
-<div class="nav-group-label">Supply & Stock</div>
-<a class="nav-link" href="purchases.html"><span>Purchase Orders</span></a>
-<a class="nav-link" href="stock-receiving.html"><span>Stock Receiving</span></a>
-<a class="nav-link" href="inventory.html"><span>Inventory & Alerts</span></a>
-<div class="nav-group-label">Orders & Dispatch</div>
-<a class="nav-link" href="orders.html"><span>Store Orders</span></a>
-<a class="nav-link" href="deliveries.html"><span>Deliveries</span></a>
-      </nav>
-      <div class="sidebar-footer">
-        <a href="profile.html"><span>Profile &amp; Security</span></a>
-        <a href="notifications.html"><span>Notifications (4)</span></a>
-        <a href="../index.html"><span>Sign Out</span></a>
-      </div>
-    </aside>
-    <div class="main-area">
-      <header class="topbar">
-        <div class="topbar-left">
-          <a href="dashboard.html">Wholesaler</a>
-          <span class="crumb-sep">/</span>
-          <span>Vendors</span>
-          <span class="crumb-sep">/</span>
-          <strong>Vendor Details & Products</strong>
-        </div>
-        <div class="topbar-right">
-          <div class="role-switcher" title="Switch Workspace"><a class="active" href="dashboard.html">Wholesaler</a><a class="" href="partner-dashboard.html">Delivery Partner</a><a class="" href="accountant-dashboard.html">Accountant</a><a class="" href="warehouse-dashboard.html">Warehouse</a></div>
-          <a class="btn btn-sm btn-ghost" href="notifications.html">Alerts (4)</a>
-          <a class="btn btn-sm btn-ghost" href="profile.html">Profile</a>
-          <a class="btn btn-sm btn-secondary" href="../index.html">Sign Out</a>
-        </div>
-      </header>
-      <main class="content">
-        <div class="page-header">
-          <div>
-            <h1 class="page-title">Vendor Details & Products</h1>
-            <p class="page-subtitle">Vendor profile, mapped products supplied by this vendor, purchase orders, and payment summary.</p>
-          </div>
-          <div class="action-bar">
-            <a class="btn btn-secondary" href="vendors.html">← Back to Vendors</a><a class="btn btn-primary" href="purchases.html">+ Create PO</a>
-          </div>
-        </div>
-        
-    <div class="summary-strip">
-      <div><strong>Kisan Agro Mills Pvt. Ltd.</strong> <span class="mono" style="color:var(--ink-muted);">· GST 27AAACK4412D1Z8</span></div>
-      <div>Mahesh Patel · +91 98250 11990</div>
-      <div>Outstanding: <strong>₹1,85,000</strong></div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" tabindex="-1">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="sidebar-brand" href="dashboard.html"><span class="brand-logo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></span><span class="brand-text"><span class="brand-name">WholesaleDesk</span><span class="brand-tag">Apex Wholesale Traders</span></span></a>
+    <nav class="sidebar-nav">
+    <div class="nav-section">
+      <p class="nav-section-title">Overview</p>
+      <a class="nav-link" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></a>
     </div>
-
-    <div class="card">
-      <div class="card-header"><h2 class="card-title">Mapped Vendor Products</h2></div>
-      <div class="card-body">
-        <details class="inline-panel">
-          <summary class="btn btn-sm btn-primary">+ Add Vendor Product</summary>
-          <div class="panel-body">
-            <div class="form-grid-3">
-              <div class="field"><label>Product</label><select><option>Basmati Rice 25kg</option><option>Turmeric Powder 10kg</option></select></div>
-              <div class="field"><label>Vendor Code</label><input type="text" value="KAM-BAS-25" /></div>
-              <div class="field"><label>Purchase Price (₹)</label><input type="number" value="2080" /></div>
-            </div>
-            <div style="margin-top:10px;text-align:right;"><a class="btn btn-sm btn-primary" href="vendor-details.html">Save Product</a></div>
-          </div>
-        </details>
-        <div class="table-wrap" style="margin-bottom:0;">
-          <table>
-            <thead><tr><th>Product</th><th>SKU</th><th>Vendor Code</th><th class="text-right">Purchase Price</th><th>Action</th></tr></thead>
-            <tbody>
-              <tr><td>Basmati Rice Premium 25kg</td><td class="mono">GRN-BAS-25K</td><td class="mono">KAM-BAS-25</td><td class="num text-right">₹2,080</td><td><a class="btn btn-sm btn-ghost" href="vendor-details.html">Remove</a></td></tr>
-              <tr><td>Turmeric Powder 10kg</td><td class="mono">SPC-TUR-10K</td><td class="mono">KAM-TUR-10</td><td class="num text-right">₹1,320</td><td><a class="btn btn-sm btn-ghost" href="vendor-details.html">Remove</a></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Inventory Management</p>
+      <a class="nav-link" href="products.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16.5 9.4-9-5.19"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg><span>Products</span></a>
+      <a class="nav-link" href="inventory.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg><span>Inventory</span></a>
     </div>
-
-    <div class="action-bar">
-      <a class="btn btn-secondary" href="purchases.html">View Purchase Orders →</a>
-      <a class="btn btn-ghost" href="vendor-payments.html">View Invoices &amp; Payments →</a>
+    <div class="nav-section">
+      <p class="nav-section-title">Purchase Management</p>
+      <a class="nav-link active" href="vendors.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Vendors</span></a>
+      <a class="nav-link" href="purchase-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg><span>Purchase Orders</span></a>
     </div>
-    
-      </main>
+    <div class="nav-section">
+      <p class="nav-section-title">Sales Management</p>
+      <a class="nav-link" href="stores.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5"/><path d="M3 9.5h18v1a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13.5V21h14v-7.5"/><path d="M10 21v-5h4v5"/></svg><span>Stores</span></a>
+      <a class="nav-link" href="store-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span>Store Orders</span></a>
+      <a class="nav-link" href="backorders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Backorders</span></a>
+      <a class="nav-link" href="sales.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.67 0 6.67-10 0-10"/></svg><span>Sales</span></a>
     </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Reports</p>
+      <a class="nav-link" href="sales-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>Sales Reports</span></a>
+      <a class="nav-link" href="invoice-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg><span>Invoice Reports</span></a>
+      <a class="nav-link" href="bill-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8H8"/><path d="M16 12H8"/><path d="M13 16H8"/></svg><span>Bill Reports</span></a>
+    </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-card"><span class="avatar">RM</span><div class="user-meta"><strong>Rajesh Mehta</strong><span>Apex Wholesale Traders</span></div></div>
+      <a class="sidebar-logout" href="../index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>Logout</a>
+    </div>
+  </aside>
+  <label for="nav-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+  <div class="main">
+    <header class="topbar">
+      <label for="nav-toggle" class="menu-toggle" title="Menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg><span class="sr-only">Toggle navigation</span></label>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="dashboard.html">Home</a></li><li><span>Purchase Management</span></li><li><a href="vendors.html">Vendors</a></li><li><span aria-current="page">Kaveri Edible Oils Pvt. Ltd.</span></li></ol></nav>
+    </header>
+    <main class="content" id="main-content">
+<div class="page-header">
+  <div class="page-heading"><h1 class="page-title">Kaveri Edible Oils Pvt. Ltd.</h1></div>
+</div>
+<section class="card section"><div class="info-columns"><div><p class="info-heading">Vendor Information</p><p>Vendor ID: <span class="mono">V-202</span></p><p><span class="strong">Kaveri Edible Oils Pvt. Ltd.</span></p><p>GST: <span class="mono">24AABCK7781M1Z3</span></p></div><div><p class="info-heading">Contact Details</p><p>Suresh Iyer</p><p>+91 98450 22871</p><p>orders@kaveriedibleoils.in</p></div><div><p class="info-heading">Address</p><p>Plot 22, GIDC Metoda, Kalawad Road, Rajkot – 360021, Gujarat</p></div><div><p class="info-heading">Total Products</p><p><span class="strong">6</span></p></div></div></section>
+<section class="card"><div class="tabs"><input type="radio" name="vendor-tabs" id="vendor-tabs-0" class="tab-radio" checked><input type="radio" name="vendor-tabs" id="vendor-tabs-1" class="tab-radio">
+<div class="tab-list" role="tablist"><label for="vendor-tabs-0" class="tab" role="tab">Vendor Inventory</label><label for="vendor-tabs-1" class="tab" role="tab">Purchase Order History</label></div>
+<div class="tab-panels">
+<section class="tab-panel" role="tabpanel">
+<div class="tab-panel-head"><span></span><a class="btn btn-primary btn-sm" href="#add-vendor-product"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Add Product to Vendor</a></div>
+  <div class="table-wrap">
+    <table class="table">
+    <thead><tr><th>SKU</th><th>Product Name</th><th class="text-right">Available Vendor Stock</th><th class="text-right">Purchase Price</th><th>Unit</th><th class="col-actions">Actions</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono">OIL-SNF-15</span></td><td>Refined Sunflower Oil (15 L)</td><td class="text-right">380</td><td class="text-right">₹1,820.00</td><td>Tin</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-MST-01</span></td><td>Kachi Ghani Mustard Oil (1 L)</td><td class="text-right">2,600</td><td class="text-right">₹158.00</td><td>Bottle</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-GNT-05</span></td><td>Groundnut Oil (5 L)</td><td class="text-right">240</td><td class="text-right">₹890.00</td><td>Can</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-SOY-15</span></td><td>Soybean Oil (15 L)</td><td class="text-right">310</td><td class="text-right">₹1,640.00</td><td>Tin</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-RBN-01</span></td><td>Rice Bran Oil (1 L)</td><td class="text-right">1,200</td><td class="text-right">₹142.00</td><td>Pouch</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-SNF-01</span></td><td>Sunflower Oil (1 L Pouch)</td><td class="text-right">3,000</td><td class="text-right">₹128.00</td><td>Pouch</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+    </tbody>
+    </table>
   </div>
+</section>
+<section class="tab-panel" role="tabpanel">
+  <div class="table-wrap">
+    <table class="table">
+    <thead><tr><th>PO Number</th><th>Order Date</th><th class="text-right">Total Items</th><th class="text-right">Total Quantity</th><th class="text-right">Total Amount</th><th>Status</th><th class="col-actions">Actions</th></tr></thead>
+    <tbody>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0087</a></td><td>02 Dec 2026</td><td class="text-right">3</td><td class="text-right">350</td><td class="text-right">₹2,01,201.00</td><td><span class="badge badge-orange">Partially Received</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="purchase-order-details.html">View</a></div></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0079</a></td><td>12 Nov 2026</td><td class="text-right">4</td><td class="text-right">420</td><td class="text-right">₹2,84,550.00</td><td><span class="badge badge-success">Received</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="purchase-order-details.html">View</a></div></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0071</a></td><td>24 Oct 2026</td><td class="text-right">3</td><td class="text-right">600</td><td class="text-right">₹1,96,140.00</td><td><span class="badge badge-success">Received</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="purchase-order-details.html">View</a></div></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0063</a></td><td>03 Oct 2026</td><td class="text-right">2</td><td class="text-right">150</td><td class="text-right">₹58,380.00</td><td><span class="badge badge-danger">Cancelled</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="purchase-order-details.html">View</a></div></td></tr>
+      <tr><td><a class="text-link" href="purchase-order-details.html">PO-2026-0055</a></td><td>15 Sep 2026</td><td class="text-right">4</td><td class="text-right">520</td><td class="text-right">₹3,12,620.00</td><td><span class="badge badge-success">Received</span></td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="purchase-order-details.html">View</a></div></td></tr>
+    </tbody>
+    </table>
+  </div>
+</section>
+</div>
+</div></section>
+    </main>
+  </div>
+<div class="modal" id="add-vendor-product" role="dialog" aria-modal="true" aria-labelledby="add-vendor-product-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="add-vendor-product-title">Add Product to Vendor</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<div class="form-grid cols-1"><label class="form-group"><span class="form-label">Select Product <span class="req">*</span></span><select class="form-control" name="product_id"><option>Select a product from the master catalogue</option><option selected>Cottonseed Oil (15 L) — OIL-CTN-15</option><option>Premium Basmati Rice (25 kg) — GRN-BSM-25</option><option>Toor Dal (1 kg) — GRN-TDL-01</option><option>White Sugar (50 kg) — SUG-WHT-50</option><option>Chakki Fresh Atta (10 kg) — FLR-ATA-10</option><option>Assam CTC Tea (500 g) — BEV-TEA-500</option></select></label><label class="form-group"><span class="form-label">Purchase Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="purchase_price" value="1690.00" placeholder="0.00" inputmode="decimal"></span></label><label class="form-group"><span class="form-label">Available Stock <span class="req">*</span></span><input type="number" class="form-control" name="vendor_stock" value="450" placeholder="0" min="0"></label></div>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Cancel</a><a class="btn btn-primary" href="#close">Add Product</a></div>
+  </div>
+</div>
+<div class="modal" id="edit-vendor-product" role="dialog" aria-modal="true" aria-labelledby="edit-vendor-product-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="edit-vendor-product-title">Edit Vendor Product</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<div class="form-grid cols-1"><label class="form-group"><span class="form-label">Product</span><input type="text" class="form-control" value="Refined Sunflower Oil (15 L) — OIL-SNF-15" readonly></label><label class="form-group"><span class="form-label">Purchase Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="purchase_price" value="1820.00" placeholder="0.00" inputmode="decimal"></span></label><label class="form-group"><span class="form-label">Available Stock <span class="req">*</span></span><input type="number" class="form-control" name="vendor_stock" value="380" placeholder="0" min="0"></label></div>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Cancel</a><a class="btn btn-primary" href="#close">Save Changes</a></div>
+  </div>
+</div>
+<div class="modal" id="remove-vendor-product" role="dialog" aria-modal="true" aria-labelledby="remove-vendor-product-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog modal-sm">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="remove-vendor-product-title">Remove Product</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<p class="fs-13">Remove <strong>Refined Sunflower Oil (15 L)</strong> from this vendor?</p>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Go Back</a><a class="btn btn-danger" href="#close">Remove</a></div>
+  </div>
+</div>
 </body>
 </html>

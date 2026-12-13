@@ -1,99 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sign In — WHOLESALE DESK</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WholesaleDesk — wholesaler inventory and order management">
+  <title>Login · WholesaleDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="auth-shell">
-    <header class="auth-header">
-      <a href="index.html" class="brand-mark">
-        <span class="brand-square">W</span>
-        <span>WHOLESALE DESK</span>
-      </a>
-      <div class="action-bar">
-        <a class="btn btn-sm btn-secondary" href="pages/register.html">Register Business</a>
-        <a class="btn btn-sm btn-primary" href="index.html">Sign In</a>
-      </div>
-    </header>
-    <main class="auth-main">
-      <div class="auth-card narrow">
-        <div class="card-header">
-          <div>
-            <h1 class="page-title" style="font-size:20px;">Sign In</h1>
-            <p class="page-subtitle">Enter your email or mobile number to open your wholesale workspace.</p>
-          </div>
-        </div>
-        
-    <div class="card-body">
-      <div class="form-grid" style="grid-template-columns:1fr;">
-        <div class="field">
-          <label>Email or Mobile Number</label>
-          <input type="text" value="rajesh@apexwholesale.in" />
-        </div>
-        <div class="field">
-          <label>Password</label>
-          <input type="password" value="••••••••••••" />
-        </div>
-      </div>
-
-      <div style="margin-top:16px;">
-        <a class="btn btn-primary" style="width:100%;" href="pages/dashboard.html">Sign In →</a>
-      </div>
-
-      <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border-light);">
-        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-subtle);margin-bottom:8px;">
-          Open Role Workspace Directly
-        </div>
-        <div class="action-bar">
-          <a class="btn btn-sm btn-secondary" href="pages/dashboard.html">Wholesaler</a>
-          <a class="btn btn-sm btn-secondary" href="pages/partner-dashboard.html">Delivery Partner</a>
-          <a class="btn btn-sm btn-secondary" href="pages/accountant-dashboard.html">Accountant</a>
-          <a class="btn btn-sm btn-secondary" href="pages/warehouse-dashboard.html">Warehouse</a>
-        </div>
-      </div>
-
-      <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
-        <details class="inline-panel" style="flex:1;margin-bottom:0;">
-          <summary class="btn btn-sm btn-ghost">Forgot Password?</summary>
-          <div class="panel-body">
-            <div class="panel-head"><h3>Send Verification Code</h3></div>
-            <div class="field">
-              <label>Registered Email or Mobile</label>
-              <input type="text" value="+91 98765 43210" />
-            </div>
-            <div style="margin-top:10px;text-align:right;">
-              <a class="btn btn-sm btn-primary" href="index.html">Send OTP</a>
-            </div>
-          </div>
-        </details>
-
-        <details class="inline-panel" style="flex:1;margin-bottom:0;">
-          <summary class="btn btn-sm btn-ghost">Reset Password</summary>
-          <div class="panel-body">
-            <div class="panel-head"><h3>Set New Password</h3></div>
-            <div class="form-grid" style="grid-template-columns:1fr;">
-              <div class="field"><label>Verification Code</label><input type="text" value="482910" /></div>
-              <div class="field"><label>New Password</label><input type="password" value="••••••••" /></div>
-              <div class="field"><label>Confirm Password</label><input type="password" value="••••••••" /></div>
-            </div>
-            <div style="margin-top:10px;text-align:right;">
-              <a class="btn btn-sm btn-primary" href="index.html">Update Password</a>
-            </div>
-          </div>
-        </details>
-      </div>
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand"><span class="brand-logo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></span><span class="auth-brand-name">WholesaleDesk</span></div>
+      <h1>Login</h1>
+      <form class="auth-form" action="pages/dashboard.html" method="get">
+        <label class="form-group"><span class="form-label">Email Address</span><input type="email" class="form-control" placeholder="you@business.in" autocomplete="username" required></label>
+        <label class="form-group"><span class="form-label">Password</span><input type="password" class="form-control" placeholder="Enter your password" autocomplete="current-password" required></label>
+        <label class="check"><input type="checkbox"> Remember me</label>
+        <a class="btn btn-primary btn-lg btn-block" href="pages/dashboard.html">Login</a>
+      </form>
     </div>
-    <div class="card-footer">
-      <span style="font-size:12px;color:var(--ink-muted);margin-right:auto;">New wholesale business?</span>
-      <a class="btn btn-secondary" href="pages/register.html">Register Account</a>
-    </div>
-    
-      </div>
-    </main>
-  </div>
+  </main>
 </body>
 </html>

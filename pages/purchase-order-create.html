@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WholesaleDesk — wholesaler inventory and order management">
+  <title>Create Purchase Order · WholesaleDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" tabindex="-1">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="sidebar-brand" href="dashboard.html"><span class="brand-logo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></span><span class="brand-text"><span class="brand-name">WholesaleDesk</span><span class="brand-tag">Apex Wholesale Traders</span></span></a>
+    <nav class="sidebar-nav">
+    <div class="nav-section">
+      <p class="nav-section-title">Overview</p>
+      <a class="nav-link" href="dashboard.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span>Dashboard</span></a>
+    </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Inventory Management</p>
+      <a class="nav-link" href="products.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16.5 9.4-9-5.19"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg><span>Products</span></a>
+      <a class="nav-link" href="inventory.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg><span>Inventory</span></a>
+    </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Purchase Management</p>
+      <a class="nav-link" href="vendors.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Vendors</span></a>
+      <a class="nav-link active" href="purchase-orders.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg><span>Purchase Orders</span></a>
+    </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Sales Management</p>
+      <a class="nav-link" href="stores.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5"/><path d="M3 9.5h18v1a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13.5V21h14v-7.5"/><path d="M10 21v-5h4v5"/></svg><span>Stores</span></a>
+      <a class="nav-link" href="store-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span>Store Orders</span></a>
+      <a class="nav-link" href="backorders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Backorders</span></a>
+      <a class="nav-link" href="sales.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.67 0 6.67-10 0-10"/></svg><span>Sales</span></a>
+    </div>
+    <div class="nav-section">
+      <p class="nav-section-title">Reports</p>
+      <a class="nav-link" href="sales-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>Sales Reports</span></a>
+      <a class="nav-link" href="invoice-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg><span>Invoice Reports</span></a>
+      <a class="nav-link" href="bill-reports.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M16 8H8"/><path d="M16 12H8"/><path d="M13 16H8"/></svg><span>Bill Reports</span></a>
+    </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-card"><span class="avatar">RM</span><div class="user-meta"><strong>Rajesh Mehta</strong><span>Apex Wholesale Traders</span></div></div>
+      <a class="sidebar-logout" href="../index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>Logout</a>
+    </div>
+  </aside>
+  <label for="nav-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+  <div class="main">
+    <header class="topbar">
+      <label for="nav-toggle" class="menu-toggle" title="Menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg><span class="sr-only">Toggle navigation</span></label>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="dashboard.html">Home</a></li><li><span>Purchase Management</span></li><li><a href="purchase-orders.html">Purchase Orders</a></li><li><span aria-current="page">Create</span></li></ol></nav>
+    </header>
+    <main class="content" id="main-content">
+<div class="page-header">
+  <div class="page-heading"><h1 class="page-title">Create Purchase Order</h1></div>
+</div>
+<div class="section"><section class="card">
+  <div class="card-header"><div><h2 class="card-title">Order Details</h2></div></div>
+  <div class="card-body">
+<div class="form-grid cols-4">
+<label class="form-group"><span class="form-label">Purchase Order Number</span><input type="text" class="form-control mono" name="po_number" value="PO-2026-0092" readonly></label>
+<label class="form-group"><span class="form-label">Order Date <span class="req">*</span></span><input type="date" class="form-control" name="order_date" value="2026-12-13"></label>
+<label class="form-group"><span class="form-label">Select Vendor <span class="req">*</span></span><select class="form-control" name="vendor_id"><option>Select a vendor</option><option>Shree Ganesh Agro Foods</option><option selected>Kaveri Edible Oils Pvt. Ltd.</option><option>Bharat Sugar & Salt Traders</option><option>Annapurna Grains & Flour Mills</option><option>Brahmaputra Tea Estates</option><option>Rasoi Spices & Masala Co.</option><option>CleanHome Products LLP</option><option>Sunrise Biscuits & Snacks</option><option>Gujarat Personal Care Distributors</option></select></label>
+<label class="form-group"><span class="form-label">Expected Delivery Date <span class="opt">(optional)</span></span><input type="date" class="form-control" name="expected_date" value="2026-12-20"></label>
+</div>
+  </div>
+</section></div>
+<div class="section"><section class="card">
+  <div class="card-header"><div><h2 class="card-title">Products</h2><p class="card-subtitle">Products supplied by Kaveri Edible Oils Pvt. Ltd.</p></div></div>
+  <div class="table-wrap">
+    <table class="table">
+    <thead><tr><th>Select Product</th><th class="text-right">Vendor Available Stock</th><th class="text-right">Quantity</th><th class="text-right">Purchase Price</th><th class="text-right">Line Total</th><th class="col-actions">Remove Item</th></tr></thead>
+    <tbody>
+      <tr><td><select class="form-control form-control-sm product-select" aria-label="Product"><option value="">Select a product…</option><option>Refined Sunflower Oil (15 L) — OIL-SNF-15</option><option selected>Kachi Ghani Mustard Oil (1 L) — OIL-MST-01</option><option>Groundnut Oil (5 L) — OIL-GNT-05</option><option>Soybean Oil (15 L) — OIL-SOY-15</option><option>Rice Bran Oil (1 L) — OIL-RBN-01</option><option>Sunflower Oil (1 L Pouch) — OIL-SNF-01</option></select></td><td class="text-right">2,600</td><td class="text-right"><input type="number" class="form-control form-control-sm qty-input" value="300" min="0" aria-label="Quantity"></td><td class="text-right"><span class="input-group price-input"><span class="input-addon">₹</span><input type="text" class="form-control form-control-sm" value="158.00" inputmode="decimal" aria-label="Price"></span></td><td class="text-right">₹47,400.00</td><td class="col-actions"><a class="icon-btn" href="#close" title="Remove item" aria-label="Remove item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></a></td></tr>
+      <tr><td><select class="form-control form-control-sm product-select" aria-label="Product"><option value="">Select a product…</option><option selected>Refined Sunflower Oil (15 L) — OIL-SNF-15</option><option>Kachi Ghani Mustard Oil (1 L) — OIL-MST-01</option><option>Groundnut Oil (5 L) — OIL-GNT-05</option><option>Soybean Oil (15 L) — OIL-SOY-15</option><option>Rice Bran Oil (1 L) — OIL-RBN-01</option><option>Sunflower Oil (1 L Pouch) — OIL-SNF-01</option></select></td><td class="text-right">380</td><td class="text-right"><input type="number" class="form-control form-control-sm qty-input" value="50" min="0" aria-label="Quantity"></td><td class="text-right"><span class="input-group price-input"><span class="input-addon">₹</span><input type="text" class="form-control form-control-sm" value="1820.00" inputmode="decimal" aria-label="Price"></span></td><td class="text-right">₹91,000.00</td><td class="col-actions"><a class="icon-btn" href="#close" title="Remove item" aria-label="Remove item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></a></td></tr>
+      <tr><td><select class="form-control form-control-sm product-select" aria-label="Product"><option value="">Select a product…</option><option>Refined Sunflower Oil (15 L) — OIL-SNF-15</option><option>Kachi Ghani Mustard Oil (1 L) — OIL-MST-01</option><option>Groundnut Oil (5 L) — OIL-GNT-05</option><option>Soybean Oil (15 L) — OIL-SOY-15</option><option selected>Rice Bran Oil (1 L) — OIL-RBN-01</option><option>Sunflower Oil (1 L Pouch) — OIL-SNF-01</option></select></td><td class="text-right">1,200</td><td class="text-right"><input type="number" class="form-control form-control-sm qty-input" value="120" min="0" aria-label="Quantity"></td><td class="text-right"><span class="input-group price-input"><span class="input-addon">₹</span><input type="text" class="form-control form-control-sm" value="142.00" inputmode="decimal" aria-label="Price"></span></td><td class="text-right">₹17,040.00</td><td class="col-actions"><a class="icon-btn" href="#close" title="Remove item" aria-label="Remove item"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></a></td></tr>
+    </tbody>
+    </table>
+  </div>
+  <div class="table-add-row"><a class="btn btn-secondary btn-sm" href="#close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Add Product</a></div>
+</section></div>
+<div class="grid-main-side section align-start"><section class="card">
+  <div class="card-header"><div><h2 class="card-title">Notes</h2></div></div>
+  <div class="card-body">
+<textarea class="form-control" rows="6" name="notes" placeholder="Add notes for this order"></textarea>
+  </div>
+</section><section class="card">
+  <div class="card-header"><div><h2 class="card-title">Order Summary</h2></div></div>
+  <div class="card-body">
+<div class="summary-list"><div class="summary-row"><span class="label">Total Quantity</span><span class="value">470</span></div><div class="summary-row"><span class="label">Subtotal</span><span class="value">₹1,55,440.00</span></div><div class="summary-row"><span class="label">Discount <span class="text-subtle">(optional)</span></span><span class="value"><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="discount" value="0.00" placeholder="0.00" inputmode="decimal"></span></span></div><div class="summary-row"><span class="label">Tax <span class="text-subtle">(optional)</span></span><span class="value"><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="tax" value="7772.00" placeholder="0.00" inputmode="decimal"></span></span></div><div class="summary-row total"><span class="label">Grand Total</span><span class="value">₹1,63,212.00</span></div></div>
+  </div>
+</section></div>
+<div class="card"><div class="card-body form-actions"><span class="form-actions-note">Status: <span class="badge badge-warning">Pending</span></span><a class="btn btn-secondary" href="purchase-orders.html">Cancel</a><a class="btn btn-primary" href="purchase-orders.html">Create Purchase Order</a></div></div>
+    </main>
+  </div>
+
+</body>
+</html>
