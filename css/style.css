@@ -21,7 +21,7 @@
    16. Charts (CSS-only)
    17. Order summary & delivery summary
    18. Login page
-   19. Printable documents (invoice & bill)
+   19. Printable documents (sales & purchase invoice)
    20. Utilities
    21. Responsive
    22. Print
@@ -785,6 +785,24 @@ a.stat-card:hover {
   gap: 2px;
 }
 
+.action-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-2);
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.action-legend-item .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.action-legend-item.muted .icon { color: var(--text-3); }
+.action-legend-item.success .icon { color: var(--success-text); }
+.action-legend-item.danger .icon { color: var(--danger-text); }
+
 .link-btn {
   display: inline-flex;
   align-items: center;
@@ -1252,12 +1270,55 @@ select.form-control-sm {
 }
 
 .table-actions-grid .row-actions {
-  display: grid;
-  justify-items: end;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
 }
 
 .table-actions-grid .link-btn {
   padding: 1px 6px;
+}
+
+.stock-adjustment {
+  display: inline-block;
+}
+
+.stock-adjustment[open] {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stock-adjustment summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.stock-adjustment summary::-webkit-details-marker {
+  display: none;
+}
+
+.stock-adjustment-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.stock-adjustment-label {
+  color: var(--text-3);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.stock-adjustment-inline .form-control {
+  width: 82px;
+  min-width: 0;
+  padding: 5px 6px;
 }
 
 .cell-sub {
@@ -2314,7 +2375,7 @@ select.form-control-sm {
   font-weight: 600;
 }
 
-/* 19. Printable documents (invoice & bill) ------------------------------- */
+/* 19. Printable documents (sales & purchase invoice) ------------------------------- */
 .doc-page {
   width: 210mm;
   max-width: 100%;
