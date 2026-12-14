@@ -28,12 +28,12 @@
       <p class="nav-section-title">Purchase Management</p>
       <a class="nav-link" href="vendors.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Vendors</span></a>
       <a class="nav-link" href="purchase-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg><span>Purchase Orders</span></a>
+      <a class="nav-link" href="purchase-planning.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg><span>Purchase Planning</span></a>
     </div>
     <div class="nav-section">
       <p class="nav-section-title">Sales Management</p>
       <a class="nav-link" href="stores.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5"/><path d="M3 9.5h18v1a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13.5V21h14v-7.5"/><path d="M10 21v-5h4v5"/></svg><span>Stores</span></a>
       <a class="nav-link active" href="store-orders.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span>Store Orders</span></a>
-      <a class="nav-link" href="backorders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Backorders</span></a>
       <a class="nav-link" href="sales.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.67 0 6.67-10 0-10"/></svg><span>Sales</span></a>
     </div>
     <div class="nav-section">
@@ -57,26 +57,65 @@
     <main class="content" id="main-content">
 <div class="page-header">
   <div class="page-heading"><h1 class="page-title">SO-2026-0139<span class="badge badge-orange badge-lg">Partially Delivered</span></h1></div>
-  <div class="page-actions"><a class="btn btn-secondary" href="sales-invoice-details.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>View Sales Invoice</a><a class="btn btn-secondary" href="backorder-details.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>View Linked Backorders</a></div>
+  <div class="page-actions"><a class="btn btn-secondary" href="sales-invoice-details.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>View Sales Invoice</a><a class="btn btn-outline-danger" href="#cancel-remaining">Cancel Remaining</a><a class="btn btn-primary" href="#deliver-remaining"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>Deliver Remaining</a></div>
 </div>
-<section class="card section"><div class="info-columns"><div><p class="info-heading">Store Information</p><p><span class="strong">Krishna General Stores</span></p><p>Owner: Gopal Krishnan</p><p>+91 98240 56781</p><p>gopal@krishnastores.in</p></div><div><p class="info-heading">Order</p><p>Order Number: <span class="mono">SO-2026-0139</span></p><p>Order Date: 04 Dec 2026</p><p>Status: <span class="badge badge-orange">Partially Delivered</span></p></div><div><p class="info-heading">Delivery Details</p><p>Godown 3, Behind Shyamal Row House, Satellite, Ahmedabad – 380015, Gujarat</p><p>Delivered on 05 Dec 2026</p></div></div></section>
-<section class="card">
+<section class="card section"><div class="info-columns"><div><p class="info-heading">Store Information</p><p><span class="strong">Krishna General Stores</span></p><p>Owner: Gopal Krishnan</p><p>+91 98240 56781</p><p>gopal@krishnastores.in</p></div><div><p class="info-heading">Order</p><p>Order Number: <span class="mono">SO-2026-0139</span></p><p>Order Date: 04 Dec 2026</p><p>Status: <span class="badge badge-orange">Partially Delivered</span></p></div><div><p class="info-heading">Delivery Details</p><p>Godown 3, Behind Shyamal Row House, Satellite, Ahmedabad – 380015, Gujarat</p><p>Delivered on 05 Dec 2026</p><p>Remaining ordered from vendor: <a class="nowrap" href="purchase-order-details.html">PO-2026-0090</a>, <a class="nowrap" href="purchase-order-details.html">PO-2026-0089</a></p></div></div></section>
+<section class="card section">
   <div class="card-header"><div><h2 class="card-title">Products</h2></div></div>
   <div class="table-wrap">
     <table class="table">
-    <thead><tr><th>Product Name</th><th class="text-right">Ordered Quantity</th><th class="text-right">Delivered Quantity</th><th class="text-right">Available Stock</th><th class="text-right">Remaining Quantity</th><th class="text-right">Cancelled Quantity</th><th class="text-right">Unit Price</th><th class="text-right">Total Amount</th></tr></thead>
+    <thead><tr><th>Product Name</th><th class="text-right">Ordered Quantity</th><th class="text-right">Delivered Quantity</th><th class="text-right">Available Stock</th><th class="text-right">Remaining Quantity</th><th class="text-right">Cancelled Quantity</th><th class="text-right">Unit Price</th><th class="text-right">Discount (%)</th><th class="text-right">Total Amount</th></tr></thead>
     <tbody>
-      <tr><td>Premium Basmati Rice (25 kg)</td><td class="text-right">8</td><td class="text-right">8</td><td class="text-right">84</td><td class="text-right">0</td><td class="text-right">0</td><td class="text-right">₹2,450.00</td><td class="text-right">₹19,600.00</td></tr>
-      <tr><td>Toor Dal (1 kg)</td><td class="text-right">150</td><td class="text-right">100</td><td class="text-right">420</td><td class="text-right">50</td><td class="text-right">0</td><td class="text-right">₹135.00</td><td class="text-right">₹20,250.00</td></tr>
-      <tr><td>Chakki Fresh Atta (10 kg)</td><td class="text-right">40</td><td class="text-right">10</td><td class="text-right">12</td><td class="text-right">30</td><td class="text-right">0</td><td class="text-right">₹420.00</td><td class="text-right">₹16,800.00</td></tr>
-      <tr><td>Assam CTC Tea (500 g)</td><td class="text-right">24</td><td class="text-right">24</td><td class="text-right">160</td><td class="text-right">0</td><td class="text-right">0</td><td class="text-right">₹245.00</td><td class="text-right">₹5,880.00</td></tr>
-      <tr><td>Glucose Biscuits (Carton of 48)</td><td class="text-right">10</td><td class="text-right">10</td><td class="text-right">64</td><td class="text-right">0</td><td class="text-right">0</td><td class="text-right">₹480.00</td><td class="text-right">₹4,800.00</td></tr>
+      <tr><td>Premium Basmati Rice (25 kg)</td><td class="text-right">8</td><td class="text-right">8</td><td class="text-right">84</td><td class="text-right">0</td><td class="text-right">0</td><td class="text-right">₹2,450.00</td><td class="text-right">—</td><td class="text-right">₹19,600.00</td></tr>
+      <tr><td>Toor Dal (1 kg)</td><td class="text-right">150</td><td class="text-right">100</td><td class="text-right">420</td><td class="text-right">50</td><td class="text-right">0</td><td class="text-right">₹135.00</td><td class="text-right">—</td><td class="text-right">₹20,250.00</td></tr>
+      <tr><td>Chakki Fresh Atta (10 kg)</td><td class="text-right">40</td><td class="text-right">10</td><td class="text-right">12</td><td class="text-right">30</td><td class="text-right">0</td><td class="text-right">₹420.00</td><td class="text-right">—</td><td class="text-right">₹16,800.00</td></tr>
+      <tr><td>Assam CTC Tea (500 g)</td><td class="text-right">24</td><td class="text-right">24</td><td class="text-right">160</td><td class="text-right">0</td><td class="text-right">0</td><td class="text-right">₹245.00</td><td class="text-right">—</td><td class="text-right">₹5,880.00</td></tr>
+      <tr><td>Glucose Biscuits (Carton of 48)</td><td class="text-right">10</td><td class="text-right">10</td><td class="text-right">64</td><td class="text-right">0</td><td class="text-right">0</td><td class="text-right">₹480.00</td><td class="text-right">—</td><td class="text-right">₹4,800.00</td></tr>
     </tbody>
     </table>
   </div>
 </section>
+<div class="grid-main-side section align-start"><div></div><section class="card">
+  <div class="card-header"><div><h2 class="card-title">Order Summary</h2></div></div>
+  <div class="card-body">
+    <div class="summary-list">
+      <div class="summary-row"><span class="label">Total Quantity</span><span class="value">232</span></div>
+      <div class="summary-row"><span class="label">Subtotal</span><span class="value">₹67,330.00</span></div>
+      <div class="summary-row"><span class="label">Order Discount</span><span class="value">₹1,346.60</span></div>
+      <div class="summary-row"><span class="label">Taxable Amount</span><span class="value">₹65,983.40</span></div>
+      <div class="summary-row"><span class="label">CGST</span><span class="value">₹1,955.34</span></div>
+      <div class="summary-row"><span class="label">SGST</span><span class="value">₹1,955.34</span></div>
+      <div class="summary-row" hidden><span class="label">IGST</span><span class="value">₹0.00</span></div>
+      <div class="summary-row total"><span class="label">Grand Total</span><span class="value">₹69,894.08</span></div>
+      <div class="summary-row"><span class="label">Total Benefit over MRP</span><span class="value">₹5,085.92</span></div>
+    </div>
+  </div>
+</section></div>
     </main>
   </div>
-
+<div class="modal" id="deliver-remaining" role="dialog" aria-modal="true" aria-labelledby="deliver-remaining-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog modal-sm">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="deliver-remaining-title">Deliver Remaining</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<p class="fs-13">Deliver the remaining quantities that are now in stock? Delivered quantities are deducted from inventory. When every product is delivered, the status changes to <strong>Delivered</strong>.</p>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Go Back</a><a class="btn btn-primary" href="#close">Confirm Delivery</a></div>
+  </div>
+</div>
+<div class="modal" id="cancel-remaining" role="dialog" aria-modal="true" aria-labelledby="cancel-remaining-title">
+  <a href="#close" class="modal-overlay" aria-label="Close dialog" tabindex="-1"></a>
+  <div class="modal-dialog modal-sm">
+    <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="cancel-remaining-title">Cancel Remaining</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
+    <div class="modal-body">
+<p class="fs-13">Cancel the remaining quantities on this order? Inventory is not changed and the status changes to <strong>Partially Closed</strong>.</p>
+    </div>
+    <div class="modal-footer"><a class="btn btn-secondary" href="#close">Go Back</a><a class="btn btn-danger" href="#close">Cancel Remaining</a></div>
+  </div>
+</div>
+  <script src="../js/data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/pages/store-order-details.js"></script>
 </body>
 </html>

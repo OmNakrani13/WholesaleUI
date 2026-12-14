@@ -28,12 +28,12 @@
       <p class="nav-section-title">Purchase Management</p>
       <a class="nav-link active" href="vendors.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Vendors</span></a>
       <a class="nav-link" href="purchase-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg><span>Purchase Orders</span></a>
+      <a class="nav-link" href="purchase-planning.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg><span>Purchase Planning</span></a>
     </div>
     <div class="nav-section">
       <p class="nav-section-title">Sales Management</p>
       <a class="nav-link" href="stores.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 4.6 4h14.8L21 9.5"/><path d="M3 9.5h18v1a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13.5V21h14v-7.5"/><path d="M10 21v-5h4v5"/></svg><span>Stores</span></a>
       <a class="nav-link" href="store-orders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span>Store Orders</span></a>
-      <a class="nav-link" href="backorders.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Backorders</span></a>
       <a class="nav-link" href="sales.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.67 0 6.67-10 0-10"/></svg><span>Sales</span></a>
     </div>
     <div class="nav-section">
@@ -66,14 +66,14 @@
 <div class="tab-panel-head"><span></span><a class="btn btn-primary btn-sm" href="#add-vendor-product"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Add Product to Vendor</a></div>
   <div class="table-wrap">
     <table class="table">
-    <thead><tr><th>SKU</th><th>Product Name</th><th class="text-right">Available Vendor Stock</th><th class="text-right">Purchase Price</th><th>Unit</th><th class="col-actions">Actions</th></tr></thead>
+    <thead><tr><th>SKU</th><th>Product Name</th><th class="text-right">Purchase Price</th><th>Unit</th><th class="col-actions">Actions</th></tr></thead>
     <tbody>
-      <tr><td><span class="mono">OIL-SNF-15</span></td><td>Refined Sunflower Oil (15 L)</td><td class="text-right">380</td><td class="text-right">₹1,820.00</td><td>Tin</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
-      <tr><td><span class="mono">OIL-MST-01</span></td><td>Kachi Ghani Mustard Oil (1 L)</td><td class="text-right">2,600</td><td class="text-right">₹158.00</td><td>Bottle</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
-      <tr><td><span class="mono">OIL-GNT-05</span></td><td>Groundnut Oil (5 L)</td><td class="text-right">240</td><td class="text-right">₹890.00</td><td>Can</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
-      <tr><td><span class="mono">OIL-SOY-15</span></td><td>Soybean Oil (15 L)</td><td class="text-right">310</td><td class="text-right">₹1,640.00</td><td>Tin</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
-      <tr><td><span class="mono">OIL-RBN-01</span></td><td>Rice Bran Oil (1 L)</td><td class="text-right">1,200</td><td class="text-right">₹142.00</td><td>Pouch</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
-      <tr><td><span class="mono">OIL-SNF-01</span></td><td>Sunflower Oil (1 L Pouch)</td><td class="text-right">3,000</td><td class="text-right">₹128.00</td><td>Pouch</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-SNF-15</span></td><td>Refined Sunflower Oil (15 L)</td><td class="text-right">₹1,820.00</td><td>Tin</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-MST-01</span></td><td>Kachi Ghani Mustard Oil (1 L)</td><td class="text-right">₹158.00</td><td>Bottle</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-GNT-05</span></td><td>Groundnut Oil (5 L)</td><td class="text-right">₹890.00</td><td>Can</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-SOY-15</span></td><td>Soybean Oil (15 L)</td><td class="text-right">₹1,640.00</td><td>Tin</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-RBN-01</span></td><td>Rice Bran Oil (1 L)</td><td class="text-right">₹142.00</td><td>Pouch</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
+      <tr><td><span class="mono">OIL-SNF-01</span></td><td>Sunflower Oil (1 L Pouch)</td><td class="text-right">₹128.00</td><td>Pouch</td><td class="col-actions"><div class="row-actions"><a class="link-btn" href="#edit-vendor-product">Edit</a><a class="link-btn danger" href="#remove-vendor-product">Remove</a></div></td></tr>
     </tbody>
     </table>
   </div>
@@ -101,7 +101,7 @@
   <div class="modal-dialog">
     <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="add-vendor-product-title">Add Product to Vendor</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
     <div class="modal-body">
-<div class="form-grid cols-1"><label class="form-group"><span class="form-label">Select Product <span class="req">*</span></span><select class="form-control" name="product_id"><option>Select a product from the master catalogue</option><option selected>Cottonseed Oil (15 L) — OIL-CTN-15</option><option>Premium Basmati Rice (25 kg) — GRN-BSM-25</option><option>Toor Dal (1 kg) — GRN-TDL-01</option><option>White Sugar (50 kg) — SUG-WHT-50</option><option>Chakki Fresh Atta (10 kg) — FLR-ATA-10</option><option>Assam CTC Tea (500 g) — BEV-TEA-500</option></select></label><label class="form-group"><span class="form-label">Purchase Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="purchase_price" value="1690.00" placeholder="0.00" inputmode="decimal"></span></label><label class="form-group"><span class="form-label">Available Stock <span class="req">*</span></span><input type="number" class="form-control" name="vendor_stock" value="450" placeholder="0" min="0"></label></div>
+<div class="form-grid cols-1"><label class="form-group"><span class="form-label">Select Product <span class="req">*</span></span><select class="form-control" name="product_id"><option>Select a product from the master catalogue</option><option selected>Cottonseed Oil (15 L) — OIL-CTN-15</option><option>Premium Basmati Rice (25 kg) — GRN-BSM-25</option><option>Toor Dal (1 kg) — GRN-TDL-01</option><option>White Sugar (50 kg) — SUG-WHT-50</option><option>Chakki Fresh Atta (10 kg) — FLR-ATA-10</option><option>Assam CTC Tea (500 g) — BEV-TEA-500</option></select></label><label class="form-group"><span class="form-label">Purchase Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="purchase_price" value="1690.00" placeholder="0.00" inputmode="decimal"></span></label></div>
     </div>
     <div class="modal-footer"><a class="btn btn-secondary" href="#close">Cancel</a><a class="btn btn-primary" href="#close">Add Product</a></div>
   </div>
@@ -111,7 +111,7 @@
   <div class="modal-dialog">
     <div class="modal-header"><div class="modal-header-text"><h2 class="modal-title" id="edit-vendor-product-title">Edit Vendor Product</h2></div><a href="#close" class="modal-close" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></a></div>
     <div class="modal-body">
-<div class="form-grid cols-1"><label class="form-group"><span class="form-label">Product</span><input type="text" class="form-control" value="Refined Sunflower Oil (15 L) — OIL-SNF-15" readonly></label><label class="form-group"><span class="form-label">Purchase Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="purchase_price" value="1820.00" placeholder="0.00" inputmode="decimal"></span></label><label class="form-group"><span class="form-label">Available Stock <span class="req">*</span></span><input type="number" class="form-control" name="vendor_stock" value="380" placeholder="0" min="0"></label></div>
+<div class="form-grid cols-1"><label class="form-group"><span class="form-label">Product</span><input type="text" class="form-control" value="Refined Sunflower Oil (15 L) — OIL-SNF-15" readonly></label><label class="form-group"><span class="form-label">Purchase Price <span class="req">*</span></span><span class="input-group"><span class="input-addon">₹</span><input type="text" class="form-control text-right" name="purchase_price" value="1820.00" placeholder="0.00" inputmode="decimal"></span></label></div>
     </div>
     <div class="modal-footer"><a class="btn btn-secondary" href="#close">Cancel</a><a class="btn btn-primary" href="#close">Save Changes</a></div>
   </div>
@@ -126,5 +126,9 @@
     <div class="modal-footer"><a class="btn btn-secondary" href="#close">Go Back</a><a class="btn btn-danger" href="#close">Remove</a></div>
   </div>
 </div>
+  <script src="../js/data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/pages/vendor-details.js"></script>
 </body>
 </html>
